@@ -1,0 +1,1955 @@
+{
+  "BUILD_SAAS": {
+    "description": "Full SaaS products có thể monetize",
+    "prompts": [
+      {
+        "id": "BUILD-001",
+        "title": "Vietnamese Invoice Management System",
+        "prompt": "Build a complete invoice management SaaS for Vietnamese SMEs. Requirements:\n\n1. Vietnamese tax compliance (VAT 10%, special consumption tax)\n2. Integration-ready with Vietnamese e-invoice systems (VNPT, Viettel)\n3. Multi-currency support (VND, USD, JPY)\n4. PDF generation with Vietnamese fonts\n5. Dashboard with revenue analytics\n6. Mobile-responsive design\n\nTech stack: React + Spring Boot + PostgreSQL\n\nDeliver:\n- Complete working application\n- API documentation\n- Deployment guide\n- User manual in Vietnamese",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 4,
+        "tags": [
+          "saas",
+          "vietnam",
+          "finance",
+          "spring-boot"
+        ]
+      },
+      {
+        "id": "BUILD-002",
+        "title": "AI-Powered Children's Story Generator",
+        "prompt": "Create a web application that generates personalized bedtime stories for children. Features:\n\n1. Input: Child's name, age, interests (dinosaurs, space, animals, etc.)\n2. Story themes selector\n3. Reading level adjustment\n4. Vietnamese and English language support\n5. Text-to-speech integration\n6. Save favorite stories\n7. Illustration prompt generator (for DALL-E/Midjourney)\n8. Parent dashboard to track reading history\n\nMake it magical - add sound effects suggestions, chapter breaks for longer stories.\n\nThis is for my YouTube channel 'Code with AI' - document the build process for a tutorial series.",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "children",
+          "ai",
+          "stories",
+          "youtube-content",
+          "family"
+        ]
+      },
+      {
+        "id": "BUILD-003",
+        "title": "Prompt Engine MVP",
+        "prompt": "Build the MVP for my Prompt Engine SaaS concept. Core features:\n\n1. User profile system (skills, goals, available time)\n2. Prompt database with 10 categories\n3. Smart recommendation algorithm based on:\n   - Skill match score\n   - Goal alignment score\n   - Time availability\n   - Past prompt history (avoid repetition)\n4. Daily prompt queue generation\n5. Prompt rating and feedback system\n6. Analytics dashboard (prompts used, outcomes, time spent)\n7. Export prompts to clipboard with one click\n\nTech: React + Supabase (for quick backend)\nDesign: Clean, minimal, productivity-focused\n\nThis is the product I want to launch - make it production-ready.",
+        "estimated_hours": 12,
+        "difficulty": "medium",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "saas",
+          "prompt-engineering",
+          "core-product",
+          "priority"
+        ]
+      },
+      {
+        "id": "BUILD-004",
+        "title": "Japanese-Vietnamese Technical Dictionary",
+        "prompt": "Build a specialized technical dictionary application for IT professionals working in Japanese-Vietnamese projects. Features:\n\n1. Technical terms database (programming, infrastructure, project management)\n2. Context-aware translations (same word, different meanings in different contexts)\n3. Example sentences from real documentation\n4. Pronunciation guide (romaji + Vietnamese phonetic)\n5. Bookmark and flashcard system\n6. Offline mode\n7. API for integration with other tools\n8. Crowdsourced additions with review system\n\nThis fills a real gap - I've worked 10 years in this space and no good tool exists.\n\nInclude 500 initial terms covering:\n- Java/Spring terminology\n- Agile/Scrum terms\n- Infrastructure terms\n- Business Japanese used in IT",
+        "estimated_hours": 10,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 3,
+        "uniqueness": 5,
+        "tags": [
+          "japanese",
+          "vietnamese",
+          "dictionary",
+          "niche",
+          "outsourcing"
+        ]
+      },
+      {
+        "id": "BUILD-005",
+        "title": "Code Review AI Assistant",
+        "prompt": "Build a code review assistant that integrates with GitHub/GitLab. Features:\n\n1. Automated PR analysis:\n   - Code quality scoring\n   - Security vulnerability detection\n   - Performance issue identification\n   - Best practice violations\n2. Suggested improvements with code snippets\n3. Learning mode: adapts to team's coding standards\n4. Japanese comment support (for JP clients)\n5. Metrics dashboard for team leads\n6. Slack/Teams notifications\n\nFocus on Java/Spring Boot codebases (my expertise area).\n\nThis can be sold to Japanese outsourcing companies as a service.",
+        "estimated_hours": 15,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "devtools",
+          "code-review",
+          "github",
+          "japanese-market"
+        ]
+      },
+      {
+        "id": "BUILD-006",
+        "title": "Family Activity Planner with AI",
+        "prompt": "Create an AI-powered family activity planner. Features:\n\n1. Input: Number of kids, ages, interests (dinosaurs, space, anime, chess, sports)\n2. Weather integration (suggest indoor/outdoor)\n3. Location-based suggestions (Hanoi area)\n4. Budget consideration\n5. Activity types:\n   - Educational (museums, science centers)\n   - Physical (parks, sports)\n   - Creative (art, building)\n   - Entertainment (movies, games)\n6. Calendar integration\n7. Past activity tracking (avoid repetition)\n8. AI generates custom activity ideas based on current interests\n\nMake it useful for my own family with 3 kids, and also as content for YouTube channel.",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 3,
+        "uniqueness": 4,
+        "tags": [
+          "family",
+          "planning",
+          "personal-use",
+          "youtube-content"
+        ]
+      },
+      {
+        "id": "BUILD-007",
+        "title": "Vietnamese Restaurant Franchise Management System",
+        "prompt": "Build a management system for Vietnamese restaurant franchises (inspired by 'Bếp Nhà Phương Anh' project). Features:\n\n1. Multi-location dashboard\n2. Recipe standardization with ingredient scaling\n3. Inventory management across locations\n4. Staff scheduling\n5. Sales analytics and comparison between branches\n6. Customer feedback aggregation\n7. Marketing campaign management\n8. Franchise fee tracking\n9. Quality control checklists\n10. Supplier management\n\nDesign with 'homemade cooking' branding aesthetic.\nThis could be sold to restaurant chains expanding in Vietnam.",
+        "estimated_hours": 20,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 4,
+        "tags": [
+          "restaurant",
+          "franchise",
+          "vietnam",
+          "real-project"
+        ]
+      },
+      {
+        "id": "BUILD-008",
+        "title": "Chess Learning App for Kids",
+        "prompt": "Create an interactive chess learning application for children ages 5-12. Features:\n\n1. Animated piece tutorials (each piece has personality)\n2. Progressive lessons (pawn → full game)\n3. Puzzle mode with hints\n4. Play against AI with adjustable difficulty\n5. Vietnamese language support\n6. Achievement and badge system\n7. Parent progress reports\n8. Multiplayer for siblings\n9. Story mode: 'Save the Kingdom' narrative\n10. Voice guidance option\n\nMy kids love chess - this is both personal project and YouTube content.\n\nMake the UI colorful, engaging, with sound effects.",
+        "estimated_hours": 12,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 4,
+        "tags": [
+          "chess",
+          "children",
+          "education",
+          "family",
+          "youtube-content"
+        ]
+      },
+      {
+        "id": "BUILD-009",
+        "title": "Legacy Code Analyzer Tool",
+        "prompt": "Build a tool that analyzes legacy Java codebases and generates comprehensive reports. Features:\n\n1. Upload/connect to repository\n2. Automatic detection of:\n   - Framework versions (Spring, Hibernate, etc.)\n   - Deprecated API usage\n   - Security vulnerabilities\n   - Code duplication\n   - Circular dependencies\n   - Dead code\n3. Architecture diagram generation\n4. Technical debt scoring\n5. Modernization roadmap generator\n6. Effort estimation for upgrades\n7. Export to PDF/Word report\n\nThis is a tool I can use for consulting with Japanese clients.\nFocus on Java 8 → Java 21 migration scenarios.",
+        "estimated_hours": 15,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "legacy",
+          "java",
+          "consulting",
+          "japanese-market",
+          "high-value"
+        ]
+      },
+      {
+        "id": "BUILD-010",
+        "title": "YouTube Thumbnail Generator for Tech Content",
+        "prompt": "Build a specialized thumbnail generator for tech/coding YouTube videos. Features:\n\n1. Templates optimized for coding tutorials\n2. Code snippet visualization\n3. Face cutout integration\n4. Vietnamese text with proper fonts\n5. A/B testing suggestions\n6. Brand consistency (save colors, fonts)\n7. Batch generation\n8. Preview on YouTube search results mockup\n9. Export in multiple sizes\n\nIntegrate with my 'Code with AI' channel branding.\nAnalyze top-performing tech thumbnails for inspiration.",
+        "estimated_hours": 5,
+        "difficulty": "easy",
+        "monetization_potential": 3,
+        "learning_value": 3,
+        "uniqueness": 3,
+        "tags": [
+          "youtube",
+          "design",
+          "personal-use",
+          "content-creation"
+        ]
+      }
+    ]
+  },
+  "BUILD_TOOLS": {
+    "description": "Developer tools và utilities",
+    "prompts": [
+      {
+        "id": "TOOL-001",
+        "title": "Spring Boot Project Generator with Vietnamese Standards",
+        "prompt": "Create an advanced Spring Boot project generator that follows Vietnamese enterprise standards. Features:\n\n1. Clean Architecture template\n2. Pre-configured for:\n   - Vietnamese datetime/currency handling\n   - UTF-8 Vietnamese character support\n   - Common Vietnamese APIs (banks, e-invoice)\n3. Docker + docker-compose ready\n4. CI/CD templates (Jenkins/GitLab CI)\n5. SonarQube rules pre-configured\n6. Testing setup (Unit, Integration, E2E)\n7. Documentation templates in Vietnamese\n8. Logging with Vietnamese-friendly formats\n\nThis extends my existing Spring Boot Enterprise skill.\nMake it a CLI tool that's easy to distribute.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "spring-boot",
+          "generator",
+          "vietnam",
+          "enterprise"
+        ]
+      },
+      {
+        "id": "TOOL-002",
+        "title": "Markdown to Vietnamese eBook Converter",
+        "prompt": "Build a tool that converts Markdown files to professional Vietnamese eBooks. Features:\n\n1. Input: Markdown files/folder\n2. Output formats: EPUB, MOBI, PDF\n3. Vietnamese typography optimization\n4. Code syntax highlighting\n5. Auto-generate table of contents\n6. Cover page generator\n7. Chapter navigation\n8. Footnotes and references\n9. Index generation\n10. Amazon KDP ready formatting\n\nI want to publish technical books - this tool streamlines the process.",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 4,
+        "uniqueness": 4,
+        "tags": [
+          "ebook",
+          "publishing",
+          "vietnamese",
+          "content-creation"
+        ]
+      },
+      {
+        "id": "TOOL-003",
+        "title": "Git Commit Message Generator for Japanese Projects",
+        "prompt": "Create a CLI tool that generates proper git commit messages for Japanese-Vietnamese projects. Features:\n\n1. Conventional commits format\n2. Bilingual support (Japanese + English)\n3. JIRA/Backlog ticket number integration\n4. Template library for common changes\n5. Team terminology dictionary\n6. Pre-commit hook integration\n7. Statistics on commit patterns\n\nExample output:\n[PROJ-123] feat(認証): ログイン機能の実装 / Implement login feature\n\nThis helps junior devs in my outsourcing projects.",
+        "estimated_hours": 3,
+        "difficulty": "easy",
+        "monetization_potential": 2,
+        "learning_value": 3,
+        "uniqueness": 4,
+        "tags": [
+          "git",
+          "japanese",
+          "outsourcing",
+          "devtools"
+        ]
+      },
+      {
+        "id": "TOOL-004",
+        "title": "API Documentation Generator with Vietnamese Support",
+        "prompt": "Build an API documentation generator that creates beautiful, bilingual docs. Features:\n\n1. Input: OpenAPI/Swagger spec\n2. Output: Static HTML documentation\n3. Vietnamese + English side by side\n4. Interactive 'Try it out' feature\n5. Code samples in multiple languages\n6. Authentication flow diagrams\n7. Error code reference\n8. Changelog tracking\n9. Search functionality\n10. Dark mode\n\nSimilar to ReadMe.io but self-hosted and Vietnamese-optimized.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 4,
+        "tags": [
+          "api",
+          "documentation",
+          "vietnamese",
+          "enterprise"
+        ]
+      },
+      {
+        "id": "TOOL-005",
+        "title": "Database Schema Visualizer with Vietnamese Labels",
+        "prompt": "Create a tool that visualizes database schemas with Vietnamese annotations. Features:\n\n1. Connect to PostgreSQL/MySQL/Oracle\n2. Auto-generate ER diagrams\n3. Vietnamese column descriptions overlay\n4. Relationship annotations\n5. Export to PNG, SVG, PDF\n6. Compare two schema versions\n7. Generate migration scripts\n8. Data dictionary export (Word format for JP clients)\n\nJapanese clients always need documentation - this speeds up the process.",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 4,
+        "tags": [
+          "database",
+          "visualization",
+          "consulting",
+          "japanese-market"
+        ]
+      }
+    ]
+  },
+  "BUILD_GAMES": {
+    "description": "Games cho trẻ em và giáo dục",
+    "prompts": [
+      {
+        "id": "GAME-001",
+        "title": "Dinosaur Math Adventure",
+        "prompt": "Create an educational math game featuring dinosaurs. Target age: 5-10.\n\nGameplay:\n1. Players help dinosaurs solve math problems to survive\n2. T-Rex needs addition to hunt\n3. Brachiosaurus uses subtraction to reach leaves\n4. Pterodactyl flies with multiplication\n5. Triceratops defends with division\n\nFeatures:\n- Difficulty adapts to player level\n- Vietnamese number words option\n- Sound effects and animations\n- Progress tracking for parents\n- Reward stickers collection\n- 50+ levels\n\nMy kids love dinosaurs - this is perfect for them AND YouTube content.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 4,
+        "tags": [
+          "game",
+          "dinosaurs",
+          "math",
+          "children",
+          "family"
+        ]
+      },
+      {
+        "id": "GAME-002",
+        "title": "Space Exploration Typing Game",
+        "prompt": "Build a typing game where kids explore space by typing correctly. Features:\n\n1. Spaceship controlled by typing accuracy\n2. Visit planets (each planet = typing lesson)\n3. Collect stars for correct words\n4. Vietnamese and English word modes\n5. Planet facts appear when visited\n6. Astronaut avatar customization\n7. Mission-based progression\n8. Multiplayer race mode\n9. Keyboard heatmap showing problem keys\n\nEducational: Learn typing + space facts + vocabulary\nMy kids are interested in space - this combines their interests.",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "game",
+          "space",
+          "typing",
+          "education",
+          "children"
+        ]
+      },
+      {
+        "id": "GAME-003",
+        "title": "Animal Kingdom Builder",
+        "prompt": "Create a simulation game where kids build and manage a wildlife sanctuary. Features:\n\n1. 50+ animals with real facts\n2. Habitat building (savanna, ocean, forest, etc.)\n3. Animal care mechanics\n4. Conservation missions\n5. Vietnamese animal names and facts\n6. Breeding and genetics basics\n7. Weather and season effects\n8. Visitor management\n9. Research station for learning\n\nEducational goals:\n- Animal biology basics\n- Ecosystem understanding\n- Conservation awareness\n- Resource management\n\nMy kids love animals - this teaches while entertaining.",
+        "estimated_hours": 15,
+        "difficulty": "hard",
+        "monetization_potential": 4,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "game",
+          "animals",
+          "simulation",
+          "education",
+          "children"
+        ]
+      },
+      {
+        "id": "GAME-004",
+        "title": "Vietnamese Folklore Adventure",
+        "prompt": "Build an adventure game based on Vietnamese folklore and legends. Features:\n\n1. Characters: Thánh Gióng, Sơn Tinh-Thủy Tinh, Chử Đồng Tử\n2. Puzzle-solving gameplay\n3. Vietnamese history integration\n4. Voice narration in Vietnamese\n5. Art style: Vietnamese traditional + modern\n6. Moral lessons from each story\n7. Mini-games within story\n8. Collectible folklore encyclopedia\n\nThis teaches Vietnamese culture to my kids and others.\nPerfect for YouTube 'making of' series.",
+        "estimated_hours": 12,
+        "difficulty": "hard",
+        "monetization_potential": 4,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "game",
+          "vietnamese",
+          "culture",
+          "children",
+          "education"
+        ]
+      },
+      {
+        "id": "GAME-005",
+        "title": "Car Racing with Math Pit Stops",
+        "prompt": "Create a racing game where pit stops require solving math problems. Features:\n\n1. 10+ car models to unlock\n2. Racing tracks with pit stop zones\n3. At pit stops: solve math to refuel/repair\n4. Faster correct answers = faster pit stops\n5. Multiplayer racing\n6. Car customization (paint, upgrades)\n7. Career mode with championships\n8. Difficulty levels for different ages\n\nCombines my kids' love of cars with math practice.\nMake it feel like a real racing game, not just educational software.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 4,
+        "tags": [
+          "game",
+          "cars",
+          "racing",
+          "math",
+          "children"
+        ]
+      }
+    ]
+  },
+  "LEARN_DEEP": {
+    "description": "Deep learning về topics mới",
+    "prompts": [
+      {
+        "id": "LEARN-001",
+        "title": "Master Rust from Java Perspective",
+        "prompt": "Teach me Rust as if I'm a senior Java developer. Create a comprehensive learning path:\n\n1. Map Java concepts to Rust equivalents\n2. Explain ownership/borrowing using Java memory model as reference\n3. Compare Spring Boot patterns to Rust frameworks (Actix, Axum)\n4. Build 5 progressively complex projects:\n   - CLI tool (vs Java Main class)\n   - REST API (vs Spring Boot)\n   - Database app (vs JPA/Hibernate)\n   - Concurrent program (vs Java threads)\n   - WebSocket server (vs Spring WebSocket)\n\nFor each project, show Java way vs Rust way.\nI have RTX 4060 - include GPU programming if relevant.\n\nEnd with: 'What can I build in Rust that's hard in Java?'",
+        "estimated_hours": 20,
+        "difficulty": "hard",
+        "monetization_potential": 4,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "rust",
+          "learning",
+          "java",
+          "systems-programming"
+        ]
+      },
+      {
+        "id": "LEARN-002",
+        "title": "Understanding LLM Internals",
+        "prompt": "Explain how Large Language Models work internally, for someone with programming background but no ML experience.\n\nCover:\n1. Tokenization and embeddings (with code examples)\n2. Transformer architecture step by step\n3. Attention mechanism (implement from scratch)\n4. Training process conceptually\n5. Fine-tuning vs prompting\n6. Context window mechanics\n7. Why hallucinations happen\n8. How RLHF works\n\nInclude:\n- Python code I can run locally (RTX 4060 compatible)\n- Visualizations of each concept\n- 'Aha moment' exercises\n\nI want to deeply understand the tool I'm using daily (Claude).",
+        "estimated_hours": 15,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "llm",
+          "ai",
+          "deep-learning",
+          "understanding-tools"
+        ]
+      },
+      {
+        "id": "LEARN-003",
+        "title": "Distributed Systems from First Principles",
+        "prompt": "Teach me distributed systems as a self-contained curriculum.\n\nStart from basics:\n1. Why distributed? (CAP theorem explained simply)\n2. Consensus algorithms (Paxos, Raft - implement Raft)\n3. Distributed transactions (2PC, SAGA)\n4. Event sourcing and CQRS\n5. Message queues internals\n6. Service mesh concepts\n7. Distributed caching strategies\n8. Observability in distributed systems\n\nFor each topic:\n- Real-world example (Netflix, Uber, etc.)\n- Common mistakes and how to avoid\n- Java/Spring implementation\n- When to use vs when to avoid\n\nI work on enterprise systems - this fills a knowledge gap.",
+        "estimated_hours": 25,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 3,
+        "tags": [
+          "distributed-systems",
+          "architecture",
+          "enterprise",
+          "deep-learning"
+        ]
+      },
+      {
+        "id": "LEARN-004",
+        "title": "Compiler Design Fundamentals",
+        "prompt": "Teach me compiler design by building a small language.\n\nCurriculum:\n1. Lexical analysis (build a lexer)\n2. Parsing (recursive descent, then parser generators)\n3. Abstract Syntax Trees\n4. Semantic analysis\n5. Code generation (to bytecode or LLVM IR)\n6. Optimization basics\n7. Runtime and garbage collection concepts\n\nFinal project: Create a simple DSL for expressing business rules in Vietnamese.\n\nExample DSL:\n```\nnếu khách_hàng.tuổi >= 18 thì\n  cho_phép mua_hàng\nkhông thì\n  yêu_cầu phụ_huynh\n```\n\nThis knowledge helps me build DSLs for consulting work.",
+        "estimated_hours": 20,
+        "difficulty": "hard",
+        "monetization_potential": 4,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "compiler",
+          "dsl",
+          "language-design",
+          "advanced"
+        ]
+      },
+      {
+        "id": "LEARN-005",
+        "title": "Cryptography for Developers",
+        "prompt": "Teach me practical cryptography - what I need to know as a developer.\n\nCover:\n1. Symmetric encryption (AES) - when and how\n2. Asymmetric encryption (RSA, ECC) - real use cases\n3. Hashing - not just 'use bcrypt'\n4. Digital signatures - implement one\n5. TLS/SSL - what actually happens\n6. JWT security - common vulnerabilities\n7. Key management best practices\n8. Zero-knowledge proofs (conceptual)\n\nFor each topic:\n- Java implementation\n- Common mistakes I see in code reviews\n- 'This is how it's broken' examples\n\nI review security in outsourcing projects - need deeper understanding.",
+        "estimated_hours": 12,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 3,
+        "tags": [
+          "cryptography",
+          "security",
+          "java",
+          "enterprise"
+        ]
+      }
+    ]
+  },
+  "LEARN_AI": {
+    "description": "AI và Machine Learning topics",
+    "prompts": [
+      {
+        "id": "LEARN-AI-001",
+        "title": "Build RAG System from Scratch",
+        "prompt": "Guide me through building a complete RAG (Retrieval Augmented Generation) system.\n\nStep by step:\n1. Document ingestion pipeline\n2. Chunking strategies (and why they matter)\n3. Embedding generation (local models for RTX 4060)\n4. Vector database setup (Qdrant or Milvus)\n5. Retrieval algorithms and reranking\n6. Context construction for LLM\n7. Response generation\n8. Evaluation metrics\n\nBuild a working example: RAG system for Vietnamese legal documents.\n\nInclude:\n- Cost optimization tips\n- When RAG fails and alternatives\n- Production deployment considerations\n\nI want to offer RAG consulting services.",
+        "estimated_hours": 15,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "rag",
+          "llm",
+          "ai",
+          "consulting",
+          "practical"
+        ]
+      },
+      {
+        "id": "LEARN-AI-002",
+        "title": "AI Agent Architecture Deep Dive",
+        "prompt": "Teach me AI Agent architecture comprehensively.\n\nCover:\n1. What makes an 'agent' vs just prompting\n2. Agent frameworks comparison (LangChain, AutoGen, CrewAI)\n3. Tool/function calling patterns\n4. Memory systems (short-term, long-term, episodic)\n5. Planning and reasoning loops\n6. Multi-agent orchestration\n7. Error handling and recovery\n8. Evaluation and testing agents\n\nBuild 3 agents:\n- Simple: Task automation agent\n- Medium: Research agent\n- Complex: Multi-agent coding team\n\nAgent Engineering is emerging field - I want to be early expert.",
+        "estimated_hours": 20,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "agents",
+          "ai",
+          "agent-engineering",
+          "priority"
+        ]
+      },
+      {
+        "id": "LEARN-AI-003",
+        "title": "Fine-tuning LLMs Practically",
+        "prompt": "Teach me practical LLM fine-tuning for my RTX 4060 (8GB VRAM).\n\nCover:\n1. When to fine-tune vs prompt engineering\n2. Dataset preparation and quality\n3. LoRA and QLoRA explained\n4. Training setup (Hugging Face, Axolotl)\n5. Hyperparameter selection\n6. Evaluation and testing\n7. Deployment options\n8. Cost analysis\n\nPractical projects:\n1. Fine-tune for Vietnamese language\n2. Fine-tune for Java code style\n3. Fine-tune for specific domain (legal/medical)\n\nI want to offer custom fine-tuning services.",
+        "estimated_hours": 15,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "fine-tuning",
+          "llm",
+          "gpu",
+          "practical"
+        ]
+      },
+      {
+        "id": "LEARN-AI-004",
+        "title": "Prompt Engineering Advanced Techniques",
+        "prompt": "Take my prompt engineering to expert level.\n\nAdvanced techniques:\n1. Chain-of-Thought variations\n2. Self-consistency prompting\n3. Tree of Thoughts\n4. ReAct pattern\n5. Meta-prompting\n6. Prompt chaining architectures\n7. Dynamic prompt generation\n8. GEPA and evolutionary prompts\n9. Adversarial prompt testing\n\nFor each technique:\n- When to use (specific scenarios)\n- Template with blanks I can fill\n- Real examples that worked\n- Failure modes to avoid\n\nBuild: Prompt optimization system that iterates automatically.\n\nThis is core to my Prompt Engine product.",
+        "estimated_hours": 10,
+        "difficulty": "medium",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "prompting",
+          "ai",
+          "prompt-engine",
+          "priority"
+        ]
+      },
+      {
+        "id": "LEARN-AI-005",
+        "title": "Local AI Infrastructure",
+        "prompt": "Set up comprehensive local AI infrastructure on my machine (RTX 4060, 32GB RAM).\n\nSetup:\n1. Ollama configuration optimization\n2. vLLM for inference server\n3. Text embedding server\n4. Image generation (Stable Diffusion optimized)\n5. Speech-to-text (Whisper)\n6. Text-to-speech (local options)\n7. Vector database (Qdrant local)\n8. Monitoring and logging\n\nBenchmark:\n- What models fit in 8GB VRAM?\n- Token/second for each\n- Quality vs API comparison\n\nCost analysis: Local vs API calls for different workloads.\n\nThis reduces my API costs and enables offline work.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "local-ai",
+          "infrastructure",
+          "gpu",
+          "practical"
+        ]
+      }
+    ]
+  },
+  "RESEARCH": {
+    "description": "Research và analysis tasks",
+    "prompts": [
+      {
+        "id": "RES-001",
+        "title": "Vietnamese AI Startup Landscape",
+        "prompt": "Research and analyze the Vietnamese AI startup ecosystem.\n\nDeliver:\n1. Comprehensive map of AI companies in Vietnam\n2. Categories: AI services, AI products, AI infrastructure\n3. Funding analysis (who got funded, how much, by whom)\n4. Technical talent analysis (where are AI engineers?)\n5. Gap analysis: What's missing vs US/China/Singapore\n6. Opportunity identification for me\n7. Competitor analysis if I launch AI consulting\n8. Potential partnership targets\n\nFormat as a professional report I can reference.\nInclude sources for each claim.\n\nThis guides my business strategy in Vietnam.",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "research",
+          "vietnam",
+          "ai",
+          "business",
+          "strategy"
+        ]
+      },
+      {
+        "id": "RES-002",
+        "title": "Japanese IT Outsourcing Market Trends 2025-2030",
+        "prompt": "Analyze the Japanese IT outsourcing market evolution.\n\nResearch:\n1. Current market size and growth projections\n2. Shift from traditional outsourcing to AI-augmented\n3. Top outsourcing destinations (Vietnam vs India vs Philippines)\n4. Skill demands changing (what's hot, what's declining)\n5. Pricing trends\n6. AI impact on outsourcing model\n7. Opportunities for boutique providers\n8. Risk factors\n\nInclude:\n- Quotes/data from Japanese sources if findable\n- Implications for my consulting business\n- 5 actionable recommendations\n\n10 years experience here - I need data to evolve my approach.",
+        "estimated_hours": 5,
+        "difficulty": "medium",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "research",
+          "japanese",
+          "outsourcing",
+          "business",
+          "career"
+        ]
+      },
+      {
+        "id": "RES-003",
+        "title": "AI Education Market for Parents",
+        "prompt": "Research the market for AI-powered education products targeting parents.\n\nAnalyze:\n1. Market size (global, Vietnam, Japan)\n2. Existing players and their offerings\n3. Pricing models that work\n4. Parent pain points and desires\n5. What parents actually pay for\n6. Channel strategies (how to reach parents)\n7. Trust factors (how to build credibility)\n8. Content formats that resonate\n\nSpecific to my niche:\n- Non-technical parents wanting to teach kids coding\n- Vietnamese-speaking market\n- Potential Japanese market entry\n\nThis shapes my YouTube channel and product strategy.",
+        "estimated_hours": 5,
+        "difficulty": "medium",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "research",
+          "education",
+          "parents",
+          "youtube",
+          "market-analysis"
+        ]
+      },
+      {
+        "id": "RES-004",
+        "title": "Claude vs GPT vs Gemini Technical Comparison",
+        "prompt": "Create a deep technical comparison of leading LLMs.\n\nCompare:\n1. Architecture differences (what's public)\n2. Strengths by task type (coding, writing, analysis, etc.)\n3. Context window handling\n4. Pricing comparison (API costs)\n5. Rate limits and availability\n6. Unique features (Claude's artifacts, GPT's plugins, etc.)\n7. API ease of use\n8. Enterprise features\n\nRun actual benchmarks:\n- Same prompts across all models\n- Coding tasks, writing tasks, reasoning tasks\n- Document results systematically\n\nThis becomes content for YouTube + guides my tool choices.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "research",
+          "llm",
+          "comparison",
+          "youtube-content"
+        ]
+      },
+      {
+        "id": "RES-005",
+        "title": "Developer Productivity Tools Landscape",
+        "prompt": "Map the entire developer productivity tools landscape.\n\nCategories:\n1. AI coding assistants (Copilot, Cursor, Claude Code, etc.)\n2. Code review tools\n3. Documentation generators\n4. Testing automation\n5. DevOps/CI-CD\n6. Monitoring/Observability\n7. Collaboration tools\n\nFor each category:\n- Top 5 players with features\n- Pricing\n- Ideal user profile\n- Integration ecosystem\n- Where AI is disrupting\n\nIdentify gaps:\n- What tools don't exist but should?\n- What's over-served vs under-served?\n\nThis identifies product opportunities for me.",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 3,
+        "tags": [
+          "research",
+          "devtools",
+          "market-analysis",
+          "product-ideas"
+        ]
+      }
+    ]
+  },
+  "CREATE_CONTENT": {
+    "description": "Content creation cho YouTube và monetization",
+    "prompts": [
+      {
+        "id": "CONTENT-001",
+        "title": "YouTube Course: Claude Code Mastery",
+        "prompt": "Create a complete YouTube course curriculum: 'Claude Code Mastery for Vietnamese Developers'\n\n20 episode series:\n1. Episode outlines (10-15 min each)\n2. Scripts with timestamps\n3. Code examples for each episode\n4. Thumbnail concepts\n5. Description and SEO tags\n6. Suggested B-roll/screen recordings\n7. Call-to-actions per episode\n8. Downloadable resources per episode\n\nProgression:\n- Eps 1-5: Basics\n- Eps 6-10: Intermediate patterns\n- Eps 11-15: Advanced techniques\n- Eps 16-20: Real projects\n\nMake it authentic to my experience, not generic AI tutorial.",
+        "estimated_hours": 15,
+        "difficulty": "medium",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "youtube",
+          "course",
+          "claude-code",
+          "content-creation"
+        ]
+      },
+      {
+        "id": "CONTENT-002",
+        "title": "Technical Blog Post Series: AI for Java Developers",
+        "prompt": "Write a 10-part blog series: 'AI Integration for Java Developers'\n\nTopics:\n1. Introduction: Why Java devs need AI skills\n2. Calling LLM APIs from Spring Boot\n3. Building a chatbot with Java\n4. RAG implementation in Java\n5. AI-powered code review\n6. Testing with AI assistance\n7. Documentation generation\n8. Migrating legacy code with AI\n9. AI agents in Java\n10. Future of AI + Java\n\nEach post:\n- 2000-3000 words\n- Complete code examples\n- Diagrams\n- SEO optimized\n- Social media snippets\n\nPublish on Medium/Dev.to for visibility.",
+        "estimated_hours": 20,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 4,
+        "uniqueness": 4,
+        "tags": [
+          "blog",
+          "writing",
+          "java",
+          "ai",
+          "content-creation"
+        ]
+      },
+      {
+        "id": "CONTENT-003",
+        "title": "Ebook: Parent's Guide to Teaching Kids Coding with AI",
+        "prompt": "Write a complete ebook for my target audience: non-technical parents.\n\nTitle: 'Dạy Con Lập Trình Cùng AI - Hướng Dẫn Cho Phụ Huynh'\n\nChapters:\n1. Why coding matters for kids\n2. Age-appropriate expectations (5-8, 9-12, 13+)\n3. Setting up a learning environment\n4. Using AI tools safely with kids\n5. 10 first projects to try together\n6. Handling frustration and motivation\n7. Resources and communities\n8. When to get professional help\n9. Balancing screen time\n10. Success stories and inspiration\n\n150-200 pages\nVietnamese language\nIllustration descriptions included\nWorksheet templates as appendix\n\nThis becomes a lead magnet and potential paid product.",
+        "estimated_hours": 25,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 3,
+        "uniqueness": 5,
+        "tags": [
+          "ebook",
+          "vietnamese",
+          "parents",
+          "education",
+          "product"
+        ]
+      },
+      {
+        "id": "CONTENT-004",
+        "title": "Social Media Content Calendar",
+        "prompt": "Create a 90-day social media content calendar for 'Code with AI' brand.\n\nPlatforms:\n- YouTube (2 videos/week)\n- LinkedIn (daily posts)\n- Twitter/X (2-3 posts/day)\n- Facebook group (community posts)\n\nContent pillars:\n1. Tutorials (40%)\n2. Industry insights (20%)\n3. Personal stories (15%)\n4. Community engagement (15%)\n5. Promotion (10%)\n\nFor each post:\n- Platform\n- Post type\n- Hook/headline\n- Content outline\n- Hashtags\n- Best posting time (Vietnam timezone)\n- Visual suggestions\n\nInclude viral content ideas based on what works in tech/parenting niches.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 3,
+        "uniqueness": 3,
+        "tags": [
+          "social-media",
+          "content-calendar",
+          "youtube",
+          "marketing"
+        ]
+      },
+      {
+        "id": "CONTENT-005",
+        "title": "Video Script: Building Apps with Kids",
+        "prompt": "Write 5 complete video scripts showing me building apps with my kids.\n\nConcept: Real, unpolished footage of parent-child coding sessions.\n\nEpisodes:\n1. 'Con trai 7 tuổi và tôi làm game khủng long'\n2. 'Con gái học vẽ pixel art bằng code'\n3. 'Làm app đếm tiền tiết kiệm cho con'\n4. 'Game đua xe đơn giản cùng làm trong 1 giờ'\n5. 'Con hỏi ChatGPT và chúng tôi code theo'\n\nFor each:\n- Scene-by-scene breakdown\n- What to say at key moments\n- How to handle mistakes (keep them in)\n- Educational callouts for parents watching\n- Emotional beats (frustration → success)\n- Outro leading to next episode\n\nThis is authentic content that differentiates my channel.",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 5,
+        "learning_value": 3,
+        "uniqueness": 5,
+        "tags": [
+          "youtube",
+          "family",
+          "authentic",
+          "children",
+          "content-creation"
+        ]
+      }
+    ]
+  },
+  "SOLVE_ALGORITHMS": {
+    "description": "Algorithm và problem solving challenges",
+    "prompts": [
+      {
+        "id": "ALGO-001",
+        "title": "Implement Raft Consensus",
+        "prompt": "Implement the Raft consensus algorithm from scratch in Java.\n\nRequirements:\n1. Leader election with proper timeout handling\n2. Log replication\n3. Commit mechanism\n4. Cluster membership changes\n5. Snapshot and log compaction\n\nDeliver:\n- Complete working implementation\n- Unit tests for each component\n- Integration test with 5-node cluster\n- Visualization of state transitions\n- Documentation explaining each part\n- Comparison with reference implementations\n\nThis deepens my distributed systems knowledge for enterprise projects.",
+        "estimated_hours": 12,
+        "difficulty": "hard",
+        "monetization_potential": 3,
+        "learning_value": 5,
+        "uniqueness": 3,
+        "tags": [
+          "algorithm",
+          "distributed",
+          "java",
+          "deep-learning"
+        ]
+      },
+      {
+        "id": "ALGO-002",
+        "title": "Build a Regex Engine",
+        "prompt": "Build a regular expression engine from scratch.\n\nFeatures to support:\n1. Basic matching: ., *, +, ?\n2. Character classes: [abc], [^abc], [a-z]\n3. Anchors: ^, $\n4. Groups: (), \\1 backreferences\n5. Alternation: |\n6. Quantifiers: {n}, {n,m}\n\nImplementation:\n1. Lexer for regex syntax\n2. Parser to build AST\n3. NFA construction (Thompson's algorithm)\n4. NFA to DFA conversion (optional optimization)\n5. Matching engine\n\nDeliver:\n- Working implementation in Java or Python\n- Tests for each feature\n- Performance comparison with native regex\n- Blog post explaining the journey\n\nThis is computer science fundamentals I should know deeply.",
+        "estimated_hours": 10,
+        "difficulty": "hard",
+        "monetization_potential": 2,
+        "learning_value": 5,
+        "uniqueness": 3,
+        "tags": [
+          "algorithm",
+          "parsing",
+          "regex",
+          "fundamentals"
+        ]
+      },
+      {
+        "id": "ALGO-003",
+        "title": "Implement B-Tree Database Index",
+        "prompt": "Implement a B-Tree index structure like databases use.\n\nFeatures:\n1. Insert with node splitting\n2. Delete with rebalancing\n3. Range queries\n4. Disk-based persistence\n5. Buffer pool for caching\n6. Concurrent access (reader-writer locks)\n\nDeliver:\n- Working implementation\n- Benchmark vs in-memory structures\n- Visualization of tree operations\n- Documentation of design decisions\n- Performance analysis with different branching factors\n\nThis helps me understand database internals for optimization work.",
+        "estimated_hours": 10,
+        "difficulty": "hard",
+        "monetization_potential": 3,
+        "learning_value": 5,
+        "uniqueness": 3,
+        "tags": [
+          "algorithm",
+          "database",
+          "data-structures",
+          "fundamentals"
+        ]
+      },
+      {
+        "id": "ALGO-004",
+        "title": "Create Optimal Vietnamese Keyboard Layout",
+        "prompt": "Design an optimal keyboard layout for Vietnamese typing.\n\nApproach:\n1. Analyze Vietnamese character frequency from corpus\n2. Analyze bigram and trigram frequencies\n3. Model finger movement costs\n4. Use optimization algorithm (genetic, simulated annealing)\n5. Generate layout that minimizes typing effort\n\nConstraints:\n- Keep common Vietnamese tones accessible\n- Consider existing Telex/VNI habits\n- Optimize for programming + Vietnamese mix\n\nDeliver:\n- Optimized layout visualization\n- Comparison with QWERTY/Telex\n- Estimated speed improvement\n- Transition guide for adoption\n- Keyboard layout file for OS installation\n\nUnique, useful, and showcases optimization skills.",
+        "estimated_hours": 8,
+        "difficulty": "hard",
+        "monetization_potential": 3,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "algorithm",
+          "optimization",
+          "vietnamese",
+          "unique"
+        ]
+      },
+      {
+        "id": "ALGO-005",
+        "title": "Build Chess Engine",
+        "prompt": "Build a chess engine from scratch.\n\nComponents:\n1. Board representation (bitboards for efficiency)\n2. Move generation\n3. Evaluation function\n4. Minimax with alpha-beta pruning\n5. Transposition tables\n6. Opening book\n7. Endgame tables (optional)\n8. UCI protocol for GUI integration\n\nTarget: Beat average human (1200 ELO equivalent)\n\nDeliver:\n- Working engine\n- Web interface to play against it\n- Analysis mode for my kids' games\n- Documentation of each component\n- Performance benchmarks\n\nMy kids love chess - this is both learning and useful.",
+        "estimated_hours": 20,
+        "difficulty": "hard",
+        "monetization_potential": 3,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "algorithm",
+          "chess",
+          "game",
+          "ai",
+          "family"
+        ]
+      }
+    ]
+  },
+  "WILDCARD": {
+    "description": "Unexpected, creative, độc lạ prompts",
+    "prompts": [
+      {
+        "id": "WILD-001",
+        "title": "Simulate a Software Company",
+        "prompt": "Create a simulation of a software company that I can run like a game.\n\nFeatures:\n1. Hire developers (with different skills, salaries)\n2. Take on projects (varying complexity, deadlines, pay)\n3. Manage resources and sprint planning\n4. Handle technical debt decisions\n5. Market changes and competition\n6. Team morale and burnout mechanics\n7. Technology choice consequences\n8. Client satisfaction metrics\n\nGoal: Maximize company value over 5 simulated years.\n\nLearning embedded:\n- Project management tradeoffs\n- Technical vs business decisions\n- Scaling challenges\n- HR realities\n\nThis gamifies my management learning.",
+        "estimated_hours": 12,
+        "difficulty": "hard",
+        "monetization_potential": 3,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "simulation",
+          "game",
+          "business",
+          "creative"
+        ]
+      },
+      {
+        "id": "WILD-002",
+        "title": "Vietnamese Proverb Programming Language",
+        "prompt": "Create a programming language where keywords are Vietnamese proverbs.\n\nExamples:\n- 'có công mài sắt có ngày nên kim' = while loop (persistence)\n- 'uống nước nhớ nguồn' = import statement\n- 'đi một ngày đàng học một sàng khôn' = function call\n- 'ăn quả nhớ kẻ trồng cây' = return statement\n\nImplement:\n- Complete grammar definition\n- Interpreter that runs the code\n- 10 example programs\n- Error messages using proverbs\n- Online playground\n\nThis is absurd but:\n- Great YouTube content\n- Teaches compiler concepts\n- Celebrates Vietnamese culture\n- Memorable and shareable",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "language",
+          "creative",
+          "vietnamese",
+          "youtube-content",
+          "viral-potential"
+        ]
+      },
+      {
+        "id": "WILD-003",
+        "title": "AI Dungeon Master",
+        "prompt": "Build an AI Dungeon Master for text-based RPG adventures.\n\nFeatures:\n1. Dynamic story generation based on player choices\n2. Combat system with dice mechanics\n3. Character creation and progression\n4. Inventory management\n5. NPC relationships\n6. World state persistence\n7. Vietnamese language support\n8. Save/load games\n9. Multiplayer option\n\nGenres:\n- Fantasy (default)\n- Vietnamese folklore setting\n- Space exploration\n- Kids-friendly adventure\n\nThis is both fun to build and play with my kids.",
+        "estimated_hours": 10,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 4,
+        "tags": [
+          "game",
+          "ai",
+          "rpg",
+          "creative",
+          "family"
+        ]
+      },
+      {
+        "id": "WILD-004",
+        "title": "Reverse Engineer My Own Coding Style",
+        "prompt": "Analyze my coding style and create a 'Duong Style Guide'.\n\nInput: Samples of my Java code (provide separately)\n\nAnalyze:\n1. Naming conventions I use\n2. Comment patterns\n3. Code structure preferences\n4. Error handling style\n5. Test writing approach\n6. Documentation habits\n7. Common patterns/anti-patterns\n8. Evolution over time (if old code available)\n\nOutput:\n- Comprehensive style guide document\n- Checkstyle/Spotless rules matching my style\n- 'Duong linter' that checks for my patterns\n- Suggestions for improvement\n- Comparison with industry standards\n\nSelf-awareness is valuable.",
+        "estimated_hours": 4,
+        "difficulty": "easy",
+        "monetization_potential": 2,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "self-reflection",
+          "code-style",
+          "java",
+          "personal"
+        ]
+      },
+      {
+        "id": "WILD-005",
+        "title": "Generate a Novel Data Structure",
+        "prompt": "Invent a new data structure optimized for a specific use case.\n\nProcess:\n1. Choose a unique use case: 'Efficient undo/redo for collaborative editors'\n2. Analyze existing solutions' limitations\n3. Design novel structure from first principles\n4. Prove time/space complexity\n5. Implement and benchmark\n6. Write 'research paper' style documentation\n7. Create visualization\n\nThe goal is original thinking, not just learning existing structures.\n\nIf this is genuinely novel and useful:\n- Could become blog post series\n- Academic publication potential\n- Technical credibility builder",
+        "estimated_hours": 10,
+        "difficulty": "hard",
+        "monetization_potential": 3,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "research",
+          "data-structures",
+          "original",
+          "creative"
+        ]
+      },
+      {
+        "id": "WILD-006",
+        "title": "Time Capsule: Letter to Future Self",
+        "prompt": "Write a technical 'time capsule' about AI in January 2026.\n\nDocument:\n1. Current state of AI (what works, what doesn't)\n2. My predictions for 2027, 2028, 2030\n3. Skills I think will be valuable\n4. Skills I think will be obsolete\n5. Bets I'm making with my career\n6. Specific predictions (testable)\n\nFormat as a sealed document to open yearly.\n\nInclude:\n- Screenshot of current AI capabilities\n- Pricing comparison\n- My current workflow with AI\n- My kids' ages and what tech they use\n\nThis is reflection, but also content for 'Was I right?' videos later.",
+        "estimated_hours": 3,
+        "difficulty": "easy",
+        "monetization_potential": 3,
+        "learning_value": 3,
+        "uniqueness": 4,
+        "tags": [
+          "reflection",
+          "prediction",
+          "youtube-content",
+          "personal"
+        ]
+      },
+      {
+        "id": "WILD-007",
+        "title": "Build a Programming Language for My Kids",
+        "prompt": "Create a visual programming language designed specifically for my children.\n\nConsider their interests:\n- Dinosaurs (sprites, characters)\n- Space (backgrounds, themes)\n- Cars (movement, racing)\n- Animals (characters, sounds)\n- Drawing (output, creativity)\n\nFeatures:\n1. Drag-and-drop blocks (like Scratch but simpler)\n2. Immediate visual feedback\n3. Vietnamese language throughout\n4. Characters based on their interests\n5. Progressive complexity\n6. Parent co-pilot mode\n7. Achievement system\n8. Share creations\n\nThis is the ultimate 'Code with AI' content:\n- Build it on camera\n- Kids test it\n- Authentic journey\n- Useful product",
+        "estimated_hours": 20,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "language",
+          "children",
+          "family",
+          "youtube-content",
+          "product",
+          "priority"
+        ]
+      },
+      {
+        "id": "WILD-008",
+        "title": "AI Debate Simulator",
+        "prompt": "Build a system where two AI instances debate a topic while I judge.\n\nFeatures:\n1. Topic input\n2. Two AI personas with different viewpoints\n3. Structured debate format (opening, rebuttal, closing)\n4. Argument quality scoring\n5. Logical fallacy detection\n6. Fact-checking integration\n7. Summary generation\n8. Winner determination with reasoning\n\nUse cases:\n- Explore complex topics\n- Decision-making aid\n- Learning tool for critical thinking\n- Entertainment\n\nBuild using Claude API (within my Max subscription limits).",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "ai",
+          "debate",
+          "creative",
+          "learning-tool"
+        ]
+      },
+      {
+        "id": "WILD-009",
+        "title": "Productivity Analytics Dashboard for AI Usage",
+        "prompt": "Build a personal analytics system for my AI usage.\n\nTrack:\n1. Time spent with AI tools (Claude, etc.)\n2. Types of tasks done\n3. Output generated (code, content, etc.)\n4. Value estimation per session\n5. Prompt patterns that work best\n6. Learning progress over time\n7. ROI calculation for subscriptions\n\nVisualize:\n- Daily/weekly/monthly reports\n- Most productive times\n- Task distribution\n- Value generated vs cost\n- Improvement trends\n\nThis validates my $100/month investment.",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 3,
+        "uniqueness": 4,
+        "tags": [
+          "analytics",
+          "productivity",
+          "personal",
+          "meta"
+        ]
+      },
+      {
+        "id": "WILD-010",
+        "title": "Museum of Bad Code",
+        "prompt": "Create an interactive 'Museum of Bad Code' experience.\n\nExhibits:\n1. Hall of Horrible Variable Names\n2. Gallery of Spaghetti Code\n3. Temple of Premature Optimization\n4. Archive of Anti-Patterns\n5. Shrine of Copy-Paste Disasters\n\nFeatures:\n- Each exhibit has real examples (anonymized)\n- Explain what's wrong\n- Show how to fix it\n- Quiz: 'Spot the problem'\n- Contribution system for new exhibits\n- Hall of Fame for improved code\n\nThis is:\n- Educational (learn from mistakes)\n- Funny (everyone relates)\n- Shareable content\n- YouTube video series",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "creative",
+          "education",
+          "humor",
+          "youtube-content",
+          "viral-potential"
+        ]
+      }
+    ]
+  },
+  "CONSULTING_SERVICES": {
+    "description": "Prompts cho dịch vụ consulting có thể bán",
+    "prompts": [
+      {
+        "id": "CONSULT-001",
+        "title": "Java 8 to Java 21 Migration Assessment",
+        "prompt": "Create a comprehensive migration assessment template for Java 8 to Java 21 upgrades.\n\nDeliver:\n1. Checklist of breaking changes between versions\n2. Deprecated API inventory scanner (code)\n3. New features worth adopting:\n   - Records\n   - Sealed classes\n   - Pattern matching\n   - Virtual threads\n4. Testing strategy for migration\n5. Risk assessment matrix\n6. Timeline estimation formula\n7. Communication templates for stakeholders\n8. Rollback procedures\n\nFormat as professional consulting deliverable.\nInclude Japanese-translated executive summary.\n\nThis becomes a productized service I can offer to JP clients.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 4,
+        "tags": [
+          "consulting",
+          "java",
+          "migration",
+          "japanese-market",
+          "service"
+        ]
+      },
+      {
+        "id": "CONSULT-002",
+        "title": "Technical Due Diligence Framework",
+        "prompt": "Build a complete technical due diligence framework for software acquisitions.\n\nAssessment areas:\n1. Code quality metrics and how to gather them\n2. Architecture evaluation rubric\n3. Security vulnerability checklist\n4. Technical debt quantification\n5. Team capability assessment\n6. Documentation completeness score\n7. Infrastructure audit\n8. Scalability analysis\n9. Third-party dependency risks\n10. IP and licensing review\n\nDeliver:\n- Questionnaire template\n- Scoring rubric\n- Report template\n- Red flags checklist\n- Sample final report\n\nTarget clients: VCs, PE firms in Vietnam/Singapore.",
+        "estimated_hours": 10,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "consulting",
+          "due-diligence",
+          "high-value",
+          "framework"
+        ]
+      },
+      {
+        "id": "CONSULT-003",
+        "title": "AI Readiness Assessment Tool",
+        "prompt": "Create an 'AI Readiness Assessment' tool for enterprises.\n\nAssess:\n1. Data maturity\n   - Data quality\n   - Data governance\n   - Data infrastructure\n2. Technical capability\n   - ML/AI skills in team\n   - Infrastructure readiness\n   - Tool familiarity\n3. Organizational readiness\n   - Leadership buy-in\n   - Change management\n   - Budget allocation\n4. Use case clarity\n   - Problem definition\n   - Success metrics\n   - ROI expectations\n\nDeliver:\n- Self-assessment questionnaire\n- Scoring algorithm\n- Maturity level definitions\n- Roadmap generator based on score\n- Executive presentation template\n\nThis is a $5k-$15k consulting engagement productized.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "consulting",
+          "ai",
+          "assessment",
+          "enterprise",
+          "product"
+        ]
+      },
+      {
+        "id": "CONSULT-004",
+        "title": "Performance Audit Template for Spring Boot Apps",
+        "prompt": "Create a comprehensive performance audit methodology for Spring Boot applications.\n\nAudit components:\n1. Database queries\n   - N+1 detection\n   - Index analysis\n   - Connection pool sizing\n2. Caching strategy\n   - Cache hit ratios\n   - Cache invalidation\n   - Distributed cache config\n3. JVM tuning\n   - GC analysis\n   - Heap sizing\n   - Thread pool optimization\n4. API performance\n   - Response time benchmarks\n   - Throughput testing\n   - Rate limiting\n5. Memory leaks\n   - Heap dump analysis\n   - Object retention\n\nDeliver:\n- Step-by-step audit runbook\n- Tool configuration (JProfiler, VisualVM, etc.)\n- Report template\n- Quick wins checklist\n- Before/after comparison template\n\nJP clients love detailed documentation - this fits perfectly.",
+        "estimated_hours": 10,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "consulting",
+          "performance",
+          "spring-boot",
+          "japanese-market"
+        ]
+      },
+      {
+        "id": "CONSULT-005",
+        "title": "Microservices Migration Playbook",
+        "prompt": "Create a complete playbook for monolith to microservices migration.\n\nPhases:\n1. Assessment\n   - Monolith analysis\n   - Domain identification\n   - Dependency mapping\n2. Strategy\n   - Strangler fig pattern implementation\n   - Service boundaries\n   - Data decomposition\n3. Implementation\n   - Service extraction order\n   - API gateway setup\n   - Service mesh configuration\n4. Testing\n   - Contract testing\n   - Integration testing\n   - Chaos engineering basics\n5. Operations\n   - Monitoring setup\n   - Logging aggregation\n   - Deployment pipelines\n\nDeliver:\n- Decision framework for when NOT to migrate\n- Effort estimation model\n- Risk mitigation strategies\n- Team structure recommendations\n- Communication plan template\n\nThis is a $50k-$200k engagement I can offer.",
+        "estimated_hours": 15,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "consulting",
+          "microservices",
+          "architecture",
+          "high-value"
+        ]
+      }
+    ]
+  },
+  "AUTOMATION_SCRIPTS": {
+    "description": "Scripts và automation cho daily workflow",
+    "prompts": [
+      {
+        "id": "AUTO-001",
+        "title": "Daily Standup Report Generator",
+        "prompt": "Create an automated daily standup report generator.\n\nInputs (gather automatically):\n1. Git commits from yesterday\n2. JIRA/Trello tickets updated\n3. PR reviews done\n4. Calendar meetings attended\n5. Slack activity summary (manual input option)\n\nOutput:\n- Yesterday's accomplishments (auto-generated from commits)\n- Today's plan (from calendar + tickets)\n- Blockers (from ticket labels/flags)\n\nFormats:\n- Plain text for Slack\n- Japanese format for JP clients\n- Email format\n- Markdown for documentation\n\nSchedule: Runs every morning, copies to clipboard.",
+        "estimated_hours": 4,
+        "difficulty": "easy",
+        "monetization_potential": 2,
+        "learning_value": 3,
+        "uniqueness": 3,
+        "tags": [
+          "automation",
+          "productivity",
+          "personal-use"
+        ]
+      },
+      {
+        "id": "AUTO-002",
+        "title": "Code Review Checklist Enforcer",
+        "prompt": "Build an automated code review assistant.\n\nFunctionality:\n1. Pre-PR checks:\n   - Tests passing\n   - Coverage threshold met\n   - No TODO/FIXME added\n   - No debug code\n   - No credentials\n2. Style checks:\n   - Consistent naming\n   - Proper comments\n   - Documentation updated\n3. Architecture checks:\n   - No circular dependencies\n   - Proper layer separation\n   - API contracts validated\n4. Security checks:\n   - OWASP top 10 basics\n   - Input validation\n   - SQL injection patterns\n\nOutput: Markdown checklist with auto-checked items.\n\nIntegrate with GitHub Actions.",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 3,
+        "tags": [
+          "automation",
+          "code-review",
+          "github",
+          "devtools"
+        ]
+      },
+      {
+        "id": "AUTO-003",
+        "title": "YouTube Content Pipeline Automation",
+        "prompt": "Build an automation pipeline for my YouTube content creation.\n\nSteps automated:\n1. Idea capture\n   - Quick voice/text note\n   - Auto-categorize by content pillar\n   - Priority scoring\n2. Research compilation\n   - Related videos analysis\n   - Keyword research\n   - Trending topics check\n3. Outline generation\n   - AI-generated outline from idea\n   - Previous video callbacks\n   - CTA suggestions\n4. Post-production\n   - Description template fill\n   - Tag generation\n   - Thumbnail checklist\n5. Publishing\n   - Cross-platform scheduling\n   - Notification to community\n\nTool: React web app or CLI",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 3,
+        "uniqueness": 4,
+        "tags": [
+          "automation",
+          "youtube",
+          "content-creation",
+          "personal-use"
+        ]
+      },
+      {
+        "id": "AUTO-004",
+        "title": "Invoice Automation System",
+        "prompt": "Build complete freelance invoicing automation.\n\nFeatures:\n1. Time tracking integration\n   - Import from Toggl/Clockify\n   - Manual entry fallback\n2. Invoice generation\n   - Multiple currencies (VND, USD, JPY)\n   - Multiple languages\n   - Professional template\n3. Delivery\n   - Email with PDF attached\n   - Follow-up reminders\n   - Payment tracking\n4. Reporting\n   - Monthly revenue summary\n   - Client breakdown\n   - Tax preparation export\n5. Vietnamese e-invoice compliance (optional)\n\nThis saves me hours monthly and is professional for clients.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 3,
+        "uniqueness": 3,
+        "tags": [
+          "automation",
+          "invoicing",
+          "freelance",
+          "personal-use"
+        ]
+      },
+      {
+        "id": "AUTO-005",
+        "title": "Learning Progress Tracker",
+        "prompt": "Build a personal learning progress tracking system.\n\nTrack:\n1. Topics being learned\n2. Resources consumed (books, courses, videos)\n3. Time spent per topic\n4. Notes and key learnings\n5. Practice projects completed\n6. Spaced repetition reminders\n7. Skill level self-assessment\n\nFeatures:\n- Visual skill tree/map\n- Daily/weekly learning streaks\n- Export to portfolio/LinkedIn\n- Integration with my Prompt Engine (suggest learning prompts)\n- Achievement badges\n\nThis gamifies my continuous learning.",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 3,
+        "uniqueness": 4,
+        "tags": [
+          "automation",
+          "learning",
+          "personal-use",
+          "gamification"
+        ]
+      }
+    ]
+  },
+  "JAPANESE_MARKET": {
+    "description": "Prompts specific cho Japanese market opportunities",
+    "prompts": [
+      {
+        "id": "JP-001",
+        "title": "Japanese Business Email Templates",
+        "prompt": "Create a comprehensive library of Japanese business email templates for IT projects.\n\nCategories:\n1. Project kickoff communications\n2. Status reports (週報、月報)\n3. Escalation emails\n4. Delay notifications\n5. Requirement clarifications\n6. Meeting requests and follow-ups\n7. Technical questions\n8. Delivery notifications\n9. Issue reports\n10. Appreciation and closure\n\nFor each template:\n- Japanese text with keigo levels explained\n- Vietnamese translation\n- When to use\n- Common mistakes to avoid\n- Variables to customize\n\nThis is valuable IP for training Vietnamese teams.",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 3,
+        "uniqueness": 5,
+        "tags": [
+          "japanese",
+          "templates",
+          "communication",
+          "training"
+        ]
+      },
+      {
+        "id": "JP-002",
+        "title": "Japanese Technical Specification Translator",
+        "prompt": "Build a tool that helps translate Japanese technical specifications.\n\nFeatures:\n1. Document upload (PDF, Word)\n2. Technical term dictionary integration\n3. Consistent translation memory\n4. Domain-specific modes:\n   - Banking/Finance\n   - Healthcare\n   - Manufacturing\n   - E-commerce\n5. Output formats:\n   - Direct translation\n   - Summary for developers\n   - Implementation checklist\n6. Quality scoring\n\nThis addresses a real pain point in JP outsourcing.\n10 years experience tells me this is needed.",
+        "estimated_hours": 12,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "japanese",
+          "translation",
+          "tool",
+          "outsourcing"
+        ]
+      },
+      {
+        "id": "JP-003",
+        "title": "Japanese Client Meeting Simulator",
+        "prompt": "Create an interactive simulator for Japanese business meetings.\n\nScenarios:\n1. Initial project kickoff\n2. Requirements gathering\n3. Progress reporting\n4. Handling delays/issues\n5. Scope change negotiation\n6. Contract renewal\n\nFeatures:\n- AI plays Japanese client role\n- Multiple client personalities (conservative, demanding, friendly)\n- Feedback on cultural appropriateness\n- Proper keigo usage checker\n- Body language reminders\n- Dos and Don'ts after each scenario\n\nThis trains junior Vietnamese BrSEs and PMs.",
+        "estimated_hours": 10,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "japanese",
+          "training",
+          "simulation",
+          "soft-skills"
+        ]
+      },
+      {
+        "id": "JP-004",
+        "title": "Japanese Development Standards Compliance Checker",
+        "prompt": "Build a tool that checks code against common Japanese development standards.\n\nStandards covered:\n1. Coding conventions (Japanese comments style)\n2. Naming conventions (Japanese variable naming)\n3. Documentation requirements\n4. Log message formats\n5. Error handling patterns\n6. Database naming conventions\n7. API design standards\n8. Test coverage requirements\n\nOutput:\n- Compliance score\n- Detailed findings with locations\n- Auto-fix suggestions\n- Report in Japanese format\n\nJP clients are very particular about standards compliance.",
+        "estimated_hours": 10,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "japanese",
+          "compliance",
+          "code-quality",
+          "tool"
+        ]
+      },
+      {
+        "id": "JP-005",
+        "title": "Japanese IT Terminology Quiz App",
+        "prompt": "Create a mobile-friendly quiz app for learning Japanese IT terminology.\n\nFeatures:\n1. 1000+ term database\n2. Categories:\n   - Programming terms\n   - Infrastructure terms  \n   - Project management terms\n   - Business terms\n3. Spaced repetition algorithm\n4. Context sentences from real documents\n5. Audio pronunciation\n6. Progress tracking\n7. Daily challenges\n8. Leaderboard for teams\n\nTarget users:\n- Vietnamese developers starting JP projects\n- BrSE candidates\n- Project managers\n\nThis can be a paid app or training tool.",
+        "estimated_hours": 10,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "japanese",
+          "learning",
+          "vocabulary",
+          "mobile",
+          "product"
+        ]
+      }
+    ]
+  },
+  "FAMILY_PROJECTS": {
+    "description": "Projects liên quan đến gia đình và con cái",
+    "prompts": [
+      {
+        "id": "FAM-001",
+        "title": "Interactive Dinosaur Encyclopedia",
+        "prompt": "Create an interactive dinosaur encyclopedia for my kids.\n\nFeatures:\n1. 100+ dinosaurs with:\n   - 3D model viewer (or detailed images)\n   - Size comparison with humans/cars\n   - Time period and location\n   - Diet and behavior\n   - Fun facts in Vietnamese\n2. Timeline explorer\n3. 'Did you know?' daily facts\n4. Pronunciation guide\n5. Quiz mode\n6. Favorites collection\n7. Compare two dinosaurs\n8. AR mode (optional - place dinosaur in room)\n\nMake it beautiful and engaging for ages 5-10.\nInclude roaring sound effects!",
+        "estimated_hours": 12,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 3,
+        "uniqueness": 4,
+        "tags": [
+          "family",
+          "dinosaurs",
+          "children",
+          "education",
+          "app"
+        ]
+      },
+      {
+        "id": "FAM-002",
+        "title": "Bedtime Story AI Companion",
+        "prompt": "Build a bedtime story companion app.\n\nFeatures:\n1. Story generator:\n   - Input: Child's name, favorite things\n   - Output: Personalized story\n   - Length options (5, 10, 15 minutes)\n2. Story modes:\n   - Adventure\n   - Educational\n   - Calming/sleep-inducing\n3. Text-to-speech with natural voices\n4. Background music and sounds\n5. Save favorite stories\n6. Illustration suggestions\n7. 'Continue the story' for serials\n8. Parent approval before play\n\nVietnamese language primary.\nSafe, appropriate content guaranteed.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 3,
+        "uniqueness": 4,
+        "tags": [
+          "family",
+          "stories",
+          "children",
+          "ai",
+          "app"
+        ]
+      },
+      {
+        "id": "FAM-003",
+        "title": "Family Task & Allowance Manager",
+        "prompt": "Create a family task management app with allowance tracking.\n\nFeatures:\n1. Task assignment:\n   - Daily chores\n   - Weekly responsibilities\n   - Bonus tasks\n2. Point/coin system:\n   - Complete task = earn coins\n   - Track on visual board\n   - Redeem for rewards (parent-defined)\n3. Multiple children support\n4. Parent controls:\n   - Approve completion\n   - Set point values\n   - Define rewards\n5. Statistics and history\n6. Gamification:\n   - Streaks\n   - Badges\n   - Level up\n7. Vietnamese interface\n\nTeach kids responsibility while managing household tasks.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 3,
+        "uniqueness": 3,
+        "tags": [
+          "family",
+          "tasks",
+          "parenting",
+          "gamification",
+          "app"
+        ]
+      },
+      {
+        "id": "FAM-004",
+        "title": "Kids' First Code Editor",
+        "prompt": "Build a code editor designed specifically for children.\n\nFeatures:\n1. Large, colorful interface\n2. Block-to-text transition\n   - Start with blocks\n   - See text equivalent\n   - Gradually move to text\n3. Instant visual output\n4. Error messages in friendly language\n5. Character guide (mascot helper)\n6. Tutorial missions\n7. Mini games that teach concepts:\n   - Variables = boxes holding things\n   - Loops = repeating actions\n   - Functions = recipes\n8. Parent dashboard\n\nThis is both for my kids AND YouTube content.",
+        "estimated_hours": 15,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "family",
+          "children",
+          "coding",
+          "education",
+          "product"
+        ]
+      },
+      {
+        "id": "FAM-005",
+        "title": "Space Explorer VR Experience",
+        "prompt": "Create a space exploration experience (can be 2D/web-based).\n\nFeatures:\n1. Solar system tour\n   - Visit each planet\n   - Learn facts\n   - Scale demonstrations\n2. Astronaut simulation:\n   - Space walk experience\n   - Living on space station\n   - Moon landing recreation\n3. Build your rocket:\n   - Choose parts\n   - Launch simulation\n   - See if it reaches orbit\n4. Real NASA data integration:\n   - Current Mars rover position\n   - ISS tracker\n   - Upcoming launches\n5. Vietnamese narration\n6. Quiz challenges\n\nMy kids love space - make it magical.",
+        "estimated_hours": 15,
+        "difficulty": "hard",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 4,
+        "tags": [
+          "family",
+          "space",
+          "children",
+          "education",
+          "immersive"
+        ]
+      }
+    ]
+  },
+  "META_PRODUCTIVITY": {
+    "description": "Prompts về productivity và meta-work",
+    "prompts": [
+      {
+        "id": "META-001",
+        "title": "Design My Ideal Workday",
+        "prompt": "Help me design the optimal workday structure.\n\nInputs:\n- I'm a tech manager/consultant\n- Have YouTube channel to maintain\n- 3 kids (need family time)\n- Best deep work: morning\n- Energy dips: after lunch\n- Have Claude Max subscription to utilize\n\nDesign:\n1. Hour-by-hour schedule template\n2. Task batching recommendations\n3. When to use AI vs manual work\n4. Energy management tactics\n5. Context switching minimization\n6. Buffer time placement\n7. Weekly vs daily task allocation\n8. Weekend structure\n\nConsider Vietnamese lifestyle (lunch nap culture, family dinner time).\n\nMake it practical, not idealistic.",
+        "estimated_hours": 2,
+        "difficulty": "easy",
+        "monetization_potential": 2,
+        "learning_value": 3,
+        "uniqueness": 4,
+        "tags": [
+          "productivity",
+          "planning",
+          "personal",
+          "lifestyle"
+        ]
+      },
+      {
+        "id": "META-002",
+        "title": "Second Brain Setup",
+        "prompt": "Help me set up a comprehensive Second Brain / PKM system.\n\nRequirements:\n1. Capture everything (ideas, learnings, content)\n2. Easy retrieval\n3. Connection discovery\n4. Work across devices\n5. Support Vietnamese and English\n6. Code-friendly\n7. AI-augmented search\n\nRecommend:\n- Tool choice (Obsidian, Notion, Logseq, etc.)\n- Folder/tag structure\n- Templates for common note types\n- Review and maintenance routines\n- Integration with other tools\n- Backup strategy\n\nSet up the system, not just recommend it.\nCreate starter templates and structures.",
+        "estimated_hours": 5,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 4,
+        "uniqueness": 3,
+        "tags": [
+          "productivity",
+          "pkm",
+          "setup",
+          "personal"
+        ]
+      },
+      {
+        "id": "META-003",
+        "title": "Decision Framework Generator",
+        "prompt": "Create a system for making better decisions consistently.\n\nTypes of decisions to handle:\n1. Career decisions (job offers, projects)\n2. Investment decisions (time, money)\n3. Technical decisions (architecture, tools)\n4. Business decisions (pricing, partnerships)\n5. Family decisions (education, activities)\n\nFor each type:\n- Framework with steps\n- Criteria checklist\n- Weighting system\n- Risk assessment\n- Reversibility check\n- Template to fill out\n\nOutput: Interactive decision helper tool.\n\nBased on principles from best decision-making books but practical.",
+        "estimated_hours": 5,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 4,
+        "uniqueness": 4,
+        "tags": [
+          "productivity",
+          "decision-making",
+          "framework",
+          "personal"
+        ]
+      },
+      {
+        "id": "META-004",
+        "title": "Annual Review and Planning System",
+        "prompt": "Create a comprehensive annual review and planning system.\n\nAnnual Review Template:\n1. Life areas assessment (career, family, health, finance, learning)\n2. Goals vs achievements analysis\n3. Highlight and lowlight capture\n4. Lesson extraction\n5. Gratitude reflection\n6. Relationship review\n\nAnnual Planning Template:\n1. Vision setting (3-5 years)\n2. Year theme selection\n3. Goal setting (SMART)\n4. Quarter breakdown\n5. Monthly milestones\n6. Habit formation plan\n7. Learning roadmap\n8. Financial targets\n\nMake it Vietnamese-culture aware (Tết as reset point).",
+        "estimated_hours": 4,
+        "difficulty": "easy",
+        "monetization_potential": 3,
+        "learning_value": 3,
+        "uniqueness": 3,
+        "tags": [
+          "productivity",
+          "planning",
+          "annual",
+          "personal"
+        ]
+      },
+      {
+        "id": "META-005",
+        "title": "Focus Mode Environment Optimizer",
+        "prompt": "Create a 'Focus Mode' system for my work environment.\n\nComponents:\n1. Digital environment:\n   - Website blocker configuration\n   - Notification silencing scripts\n   - Single-purpose browser profile\n   - Pomodoro timer with breaks\n2. Physical environment:\n   - Checklist for focus setup\n   - Background sound recommendations\n   - Lighting suggestions\n3. Mental preparation:\n   - Pre-focus ritual\n   - Intention setting template\n   - Distraction parking lot\n4. Exit routine:\n   - Capture incomplete thoughts\n   - Next action identification\n   - Environment reset\n\nAutomate what can be automated.\nMake starting focus mode one-click.",
+        "estimated_hours": 4,
+        "difficulty": "easy",
+        "monetization_potential": 2,
+        "learning_value": 3,
+        "uniqueness": 4,
+        "tags": [
+          "productivity",
+          "focus",
+          "automation",
+          "personal"
+        ]
+      }
+    ]
+  },
+  "RARE_TECHNIQUES": {
+    "description": "Kỹ thuật hiếm, advanced mà ít ai biết",
+    "prompts": [
+      {
+        "id": "RARE-001",
+        "title": "Build a Formal Proof for Your Algorithm",
+        "prompt": "Take any algorithm I've written and formally prove its correctness.\n\nProcess:\n1. I provide: Algorithm implementation\n2. You formalize: Preconditions, postconditions, invariants\n3. You generate: Proof in Coq, Lean, or Isabelle\n4. You verify: Proof type-checks and compiles\n5. You explain: Each proof step in plain English\n\nExample output structure:\n- Formal specification\n- Proof script\n- Human-readable explanation\n- Edge cases covered\n- Limitations of the proof\n\nStart with: Prove my sorting algorithm is correct.\n\nThis is $500/hr consulting territory - learning by doing.",
+        "estimated_hours": 8,
+        "difficulty": "very-hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "formal-methods",
+          "proof",
+          "advanced",
+          "rare"
+        ]
+      },
+      {
+        "id": "RARE-002",
+        "title": "Implement Property-Based Testing Framework",
+        "prompt": "Build a property-based testing framework from scratch.\n\nComponents:\n1. Property definition DSL\n2. Random data generators\n   - Primitives (int, string, etc.)\n   - Composable generators\n   - Shrinking for minimal failing cases\n3. Test runner\n4. Failure reporting with shrunken examples\n5. Integration with JUnit/pytest\n\nImplement:\n- Arbitrary instances for common types\n- Generator combinators (map, filter, flatMap)\n- Shrinking strategies\n- Reproducible randomness\n\nThis teaches:\n- Deep testing philosophy\n- Functional programming patterns\n- Framework design\n\nFew developers know this exists, let alone how to build it.",
+        "estimated_hours": 12,
+        "difficulty": "hard",
+        "monetization_potential": 4,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "testing",
+          "property-based",
+          "framework",
+          "advanced"
+        ]
+      },
+      {
+        "id": "RARE-003",
+        "title": "Create a Type System from Scratch",
+        "prompt": "Design and implement a type system for a small language.\n\nFeatures to implement:\n1. Basic types (int, string, bool)\n2. Type inference (Hindley-Milner style)\n3. Generics/Parametric polymorphism\n4. Sum types (Result, Option)\n5. Product types (records/structs)\n6. Type aliases\n7. Meaningful error messages\n\nDeliver:\n- Type checker implementation\n- REPL that shows inferred types\n- Examples demonstrating each feature\n- Explanation of the algorithm\n- Comparison with TypeScript/Java type systems\n\nThis is compiler/language theory made practical.",
+        "estimated_hours": 15,
+        "difficulty": "very-hard",
+        "monetization_potential": 4,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "type-system",
+          "compiler",
+          "language",
+          "advanced"
+        ]
+      },
+      {
+        "id": "RARE-004",
+        "title": "Build an Incremental Computation Engine",
+        "prompt": "Implement an incremental computation system (like Excel's dependency graph).\n\nFeatures:\n1. Define computations as DAG\n2. When input changes, only recompute affected nodes\n3. Automatic dependency tracking\n4. Cycle detection\n5. Lazy evaluation option\n6. Caching with invalidation\n7. Parallel execution for independent nodes\n\nUse cases to demonstrate:\n- Spreadsheet-like calculations\n- Build system (like Make)\n- UI reactivity (like React but explicit)\n\nThis is the foundation of:\n- Modern UI frameworks\n- Build tools\n- Data pipelines\n\nUnderstanding this deeply is rare and valuable.",
+        "estimated_hours": 10,
+        "difficulty": "hard",
+        "monetization_potential": 4,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "incremental",
+          "computation",
+          "reactive",
+          "advanced"
+        ]
+      },
+      {
+        "id": "RARE-005",
+        "title": "Implement CRDTs for Collaborative Editing",
+        "prompt": "Build Conflict-free Replicated Data Types from scratch.\n\nImplement:\n1. G-Counter (grow-only counter)\n2. PN-Counter (positive-negative counter)\n3. G-Set (grow-only set)\n4. OR-Set (observed-remove set)\n5. LWW-Register (last-writer-wins)\n6. RGA (Replicated Growable Array) for text\n\nFor each:\n- Implementation\n- Merge function\n- Proof of CRDT properties (commutative, associative, idempotent)\n- Practical example\n\nBuild demo: Real-time collaborative text editor using RGA.\n\nThis is the tech behind Google Docs, Figma, Notion.\nVery few developers understand it.",
+        "estimated_hours": 12,
+        "difficulty": "very-hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "crdt",
+          "distributed",
+          "collaboration",
+          "advanced"
+        ]
+      },
+      {
+        "id": "RARE-006",
+        "title": "Build Your Own Git",
+        "prompt": "Implement a simplified Git from scratch.\n\nFeatures:\n1. Object storage (blob, tree, commit)\n2. SHA-1 content addressing\n3. init, add, commit commands\n4. branch, checkout, merge (basic)\n5. log, status, diff\n6. Remote operations (clone, push, pull)\n\nUnderstand:\n- Content-addressable storage\n- Merkle trees\n- Three-way merge algorithm\n- Pack files (optional)\n\nDeliver:\n- Working implementation\n- Compatible with real Git (can clone your repo)\n- Blog post explaining each component\n\nKnowing Git internals makes you 10x better at using it.",
+        "estimated_hours": 15,
+        "difficulty": "hard",
+        "monetization_potential": 3,
+        "learning_value": 5,
+        "uniqueness": 4,
+        "tags": [
+          "git",
+          "internals",
+          "version-control",
+          "deep-learning"
+        ]
+      },
+      {
+        "id": "RARE-007",
+        "title": "Implement a Garbage Collector",
+        "prompt": "Build a garbage collector for a simple runtime.\n\nImplement:\n1. Mark and sweep collector\n2. Reference counting (with cycle detection)\n3. Copying collector\n4. Generational hypothesis demonstration\n\nFor each:\n- Working implementation\n- Visualization of memory state\n- Performance benchmarks\n- Pros and cons analysis\n\nBuild simple language with GC:\n- Allocate objects\n- Create references\n- Watch GC in action\n- Measure pause times\n\nThis is JVM/V8 internals knowledge - extremely rare.",
+        "estimated_hours": 12,
+        "difficulty": "very-hard",
+        "monetization_potential": 4,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "gc",
+          "memory",
+          "runtime",
+          "advanced"
+        ]
+      },
+      {
+        "id": "RARE-008",
+        "title": "Build a Query Optimizer",
+        "prompt": "Create a SQL query optimizer from scratch.\n\nComponents:\n1. Query parser (SQL subset)\n2. Logical plan generator\n3. Transformation rules:\n   - Predicate pushdown\n   - Projection pruning\n   - Join reordering\n4. Cost model\n5. Physical plan generator\n6. Statistics-based optimization\n\nDemonstrate:\n- Same query, different plans\n- Why order matters\n- How indexes affect choices\n- Explain plan output\n\nThis is the core of PostgreSQL/MySQL performance.\nUnderstanding this = better database usage.",
+        "estimated_hours": 15,
+        "difficulty": "very-hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "database",
+          "query-optimizer",
+          "sql",
+          "advanced"
+        ]
+      }
+    ]
+  },
+  "UNCONVENTIONAL_PROJECTS": {
+    "description": "Projects không ai nghĩ tới nhưng valuable",
+    "prompts": [
+      {
+        "id": "UNCONV-001",
+        "title": "Code Archaeology Toolkit",
+        "prompt": "Build a toolkit for 'code archaeology' - understanding old codebases.\n\nTools:\n1. Timeline reconstructor\n   - Git history analysis\n   - Author patterns\n   - Code age heatmap\n2. Decision archaeologist\n   - Find 'why' from commit messages\n   - Identify pivotal changes\n   - Link to old issues/PRs\n3. Ghost hunter\n   - Find dead code paths\n   - Identify zombie features\n   - Detect orphaned tests\n4. Tribal knowledge extractor\n   - Hidden patterns\n   - Implicit conventions\n   - Undocumented rules\n5. Evolution visualizer\n   - How modules grew/shrunk\n   - Coupling changes over time\n   - Complexity trends\n\nThis is invaluable for:\n- Joining new teams\n- Legacy modernization\n- Due diligence",
+        "estimated_hours": 12,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "archaeology",
+          "legacy",
+          "analysis",
+          "tool",
+          "unique"
+        ]
+      },
+      {
+        "id": "UNCONV-002",
+        "title": "Meeting Cost Calculator Display",
+        "prompt": "Build a meeting cost calculator that displays during video calls.\n\nFeatures:\n1. Input attendee salaries/rates (estimates okay)\n2. Real-time cost ticker during meeting\n3. 'ROI' calculator: Was this meeting worth it?\n4. Comparison: 'This meeting cost = X cups of coffee'\n5. Historical meeting cost analytics\n6. Anonymous mode (company averages)\n7. 'Expensive' alerts for overtime\n8. Post-meeting survey integration\n\nIntegrate with:\n- Google Meet (extension)\n- Zoom (app)\n- Standalone web version\n\nThis makes meetings more conscious and valuable.\nGreat YouTube content: 'How much do your meetings really cost?'",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 3,
+        "uniqueness": 5,
+        "tags": [
+          "productivity",
+          "meetings",
+          "awareness",
+          "unique"
+        ]
+      },
+      {
+        "id": "UNCONV-003",
+        "title": "Technical Interview Reverse Engineer",
+        "prompt": "Build a system that analyzes company technical interviews and predicts patterns.\n\nData sources:\n- Glassdoor reviews (public)\n- LeetCode discuss (public)\n- Blind posts (public)\n- GitHub interview repos\n\nAnalyze for a given company:\n1. Common question types\n2. Difficulty distribution\n3. Topics frequency\n4. Interviewer expectations\n5. Red flags they look for\n6. Success story patterns\n\nOutput:\n- Company interview profile\n- Preparation roadmap\n- Practice question set\n- Mock interview simulation\n\nThis is a product companies would pay for.\nJob seekers definitely would.",
+        "estimated_hours": 10,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "interview",
+          "career",
+          "analysis",
+          "product",
+          "unique"
+        ]
+      },
+      {
+        "id": "UNCONV-004",
+        "title": "Developer Energy Tracker",
+        "prompt": "Build a system that tracks developer energy/productivity patterns.\n\nTrack (with consent):\n1. Typing speed variations through day\n2. Git commit patterns\n3. Browser focus time\n4. Break patterns\n5. Meeting impact on coding\n\nAnalyze:\n1. Peak productivity hours\n2. Recovery time after meetings\n3. Context switch costs\n4. Optimal break frequency\n5. Diminishing returns point\n\nRecommend:\n- Best time for deep work\n- When to schedule meetings\n- Break timing\n- Weekly rhythm optimization\n\nPrivacy-first: All data local.\n\nThis is quantified self for developers.",
+        "estimated_hours": 10,
+        "difficulty": "hard",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "productivity",
+          "analytics",
+          "health",
+          "unique"
+        ]
+      },
+      {
+        "id": "UNCONV-005",
+        "title": "Codebase Personality Test",
+        "prompt": "Create a 'personality test' for codebases.\n\nAnalyze and score:\n1. Introvert/Extrovert (public APIs vs internal)\n2. Organized/Chaotic (structure, naming)\n3. Optimist/Pessimist (error handling approach)\n4. Risk-taker/Conservative (dependencies, patterns)\n5. Solo/Team (code ownership patterns)\n6. Young/Old (modern patterns vs legacy)\n7. Confident/Insecure (comments, tests)\n\nOutput:\n- Fun personality profile ('Your codebase is an INTJ')\n- Serious insights underneath\n- Recommendations for growth\n- Comparison with similar projects\n\nThis is:\n- Engaging way to discuss code quality\n- YouTube video content\n- Team building tool\n- Refactoring conversation starter",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "analysis",
+          "fun",
+          "code-quality",
+          "unique",
+          "viral-potential"
+        ]
+      },
+      {
+        "id": "UNCONV-006",
+        "title": "Rubber Duck Debugger Pro",
+        "prompt": "Build an AI rubber duck debugger that actually helps.\n\nFeatures:\n1. Explain your code to it (voice or text)\n2. It asks clarifying questions\n3. Based on your explanation, suggests:\n   - 'Wait, you said X but your code does Y'\n   - 'What happens if Z is null?'\n   - 'Have you considered edge case W?'\n4. Tracks your debugging session\n5. Suggests when to take a break\n6. Celebrates when you find the bug\n\nModes:\n- Patient mode (lots of questions)\n- Aggressive mode (challenges assumptions)\n- Socratic mode (only questions, no answers)\n\nThis is rubber duck debugging enhanced with AI.",
+        "estimated_hours": 5,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 3,
+        "uniqueness": 5,
+        "tags": [
+          "debugging",
+          "ai",
+          "productivity",
+          "unique"
+        ]
+      },
+      {
+        "id": "UNCONV-007",
+        "title": "Architecture Decision Record Generator",
+        "prompt": "Build a system that generates ADRs (Architecture Decision Records) from conversations.\n\nFlow:\n1. Record architecture discussion (voice or text)\n2. AI extracts:\n   - Context\n   - Decision made\n   - Options considered\n   - Consequences\n   - Status\n3. Generate markdown ADR\n4. Link related ADRs\n5. Searchable ADR database\n\nBonus:\n- Detect when ADR is needed from Slack discussions\n- Remind to create ADR after meetings\n- Track decision drift over time\n\nThis solves: 'Why did we decide this?' problem.\nJP clients especially value documentation.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "documentation",
+          "architecture",
+          "adr",
+          "unique"
+        ]
+      },
+      {
+        "id": "UNCONV-008",
+        "title": "Code Smell Perfume",
+        "prompt": "Create a code smell detector with unusual/fun approach.\n\nInstead of warnings, generate:\n1. 'Scent profile' of the codebase\n   - 'Notes of spaghetti'\n   - 'Hints of god class'\n   - 'Undertones of magic numbers'\n2. Severity as smell intensity (mild → overwhelming)\n3. 'Deodorizer' suggestions for each smell\n4. 'Freshness score' for the codebase\n5. 'Air freshener' quick fixes\n\nVisualization:\n- Smell map of the codebase\n- Freshest/smelliest modules\n- Smell trends over time\n\nMakes code quality accessible and memorable.\nPerfect for YouTube content and workshops.",
+        "estimated_hours": 6,
+        "difficulty": "medium",
+        "monetization_potential": 3,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "code-quality",
+          "fun",
+          "visualization",
+          "unique",
+          "viral-potential"
+        ]
+      }
+    ]
+  },
+  "EXPERIMENTAL_AI": {
+    "description": "Experimental AI applications và techniques",
+    "prompts": [
+      {
+        "id": "EXP-001",
+        "title": "Multi-Agent Code Review System",
+        "prompt": "Build a multi-agent system where different AI 'experts' review code.\n\nAgents:\n1. Security Expert - focuses on vulnerabilities\n2. Performance Expert - focuses on efficiency\n3. Readability Expert - focuses on maintainability\n4. Architecture Expert - focuses on design patterns\n5. Test Expert - focuses on testability\n6. Manager Agent - synthesizes and prioritizes\n\nWorkflow:\n1. Code submitted\n2. Each agent reviews independently\n3. Agents debate controversial findings\n4. Manager produces final report\n5. Disagreements highlighted for human decision\n\nThis explores:\n- Multi-agent orchestration\n- Agent debate/collaboration\n- Diverse perspective synthesis",
+        "estimated_hours": 12,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "agents",
+          "multi-agent",
+          "code-review",
+          "experimental"
+        ]
+      },
+      {
+        "id": "EXP-002",
+        "title": "Self-Improving Prompt Library",
+        "prompt": "Build a system where prompts improve themselves based on outcomes.\n\nMechanism:\n1. Prompt used → Output generated\n2. User rates outcome (1-5)\n3. System analyzes:\n   - What made good prompts good?\n   - What made bad prompts bad?\n4. Generate variations of successful prompts\n5. A/B test variations\n6. Evolve prompts over time\n\nImplement:\n- Prompt versioning\n- Performance tracking\n- Variation generator\n- Statistical significance testing\n- Auto-promotion of winners\n\nThis is GEPA/evolutionary prompts made practical.\nCore to my Prompt Engine vision.",
+        "estimated_hours": 10,
+        "difficulty": "hard",
+        "monetization_potential": 5,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "prompts",
+          "evolution",
+          "self-improving",
+          "experimental"
+        ]
+      },
+      {
+        "id": "EXP-003",
+        "title": "AI Teaching AI",
+        "prompt": "Experiment: Can Claude teach another Claude session effectively?\n\nSetup:\n1. 'Teacher' Claude learns a concept deeply\n2. Teacher generates teaching materials\n3. 'Student' Claude uses materials to learn\n4. Test student's understanding\n5. Compare with direct learning\n\nExperiments:\n- What teaching formats work best?\n- Does chain-of-thought transfer?\n- Can expertise be 'packaged'?\n- What's lost in translation?\n\nDocument:\n- Methodology\n- Results\n- Implications for AI training\n- Practical applications\n\nThis is genuine research territory.",
+        "estimated_hours": 8,
+        "difficulty": "hard",
+        "monetization_potential": 4,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "experimental",
+          "research",
+          "ai",
+          "teaching"
+        ]
+      },
+      {
+        "id": "EXP-004",
+        "title": "Consensus-Based AI Fact Checker",
+        "prompt": "Build a fact-checking system using multiple AI models.\n\nApproach:\n1. Claim submitted\n2. Query multiple models (Claude, GPT, Gemini via APIs)\n3. Each provides:\n   - Verdict (true/false/uncertain)\n   - Evidence\n   - Confidence level\n4. Analyze agreement/disagreement\n5. Weight by confidence and consistency\n6. Generate final verdict with reasoning\n\nHandle:\n- Model disagreement\n- Confidence calibration\n- Evidence quality assessment\n- 'I don't know' as valid answer\n\nThis explores AI reliability and consensus.",
+        "estimated_hours": 8,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "experimental",
+          "fact-checking",
+          "consensus",
+          "multi-model"
+        ]
+      },
+      {
+        "id": "EXP-005",
+        "title": "AI Personality Consistency Tester",
+        "prompt": "Build a system to test AI personality consistency across contexts.\n\nTest areas:\n1. Same question, different phrasing\n2. Same topic, different emotional contexts\n3. Gradual pushing of boundaries\n4. Role-playing scenarios\n5. Time delay repetition\n6. Contradiction introduction\n\nMeasure:\n- Response consistency\n- Personality drift\n- Principle adherence\n- Manipulation resistance\n\nOutput:\n- Consistency score\n- Vulnerability map\n- Comparison across models\n- Practical implications\n\nThis is AI safety research accessible to practitioners.",
+        "estimated_hours": 10,
+        "difficulty": "hard",
+        "monetization_potential": 4,
+        "learning_value": 5,
+        "uniqueness": 5,
+        "tags": [
+          "experimental",
+          "safety",
+          "testing",
+          "research"
+        ]
+      }
+    ]
+  },
+  "NICHE_MARKETS": {
+    "description": "Prompts targeting specific niche markets",
+    "prompts": [
+      {
+        "id": "NICHE-001",
+        "title": "Astrology App for Developers",
+        "prompt": "Build a tongue-in-cheek 'Developer Horoscope' app.\n\nFeatures:\n1. Daily 'predictions':\n   - 'Mercury retrograde: Expect git merge conflicts'\n   - 'Venus in code: Good day for refactoring'\n   - 'Mars opposing Saturn: Avoid deployment'\n2. Code compatibility calculator\n3. 'Best language for your sign'\n4. Sprint planning by moon phase\n5. Bug prediction based on cosmic alignment\n\nTone: Funny but not mocking astrology believers.\nActually include real patterns:\n- Monday deployment = more issues (real)\n- Friday commits = more bugs (real)\n\nThis is viral content + practical observations.",
+        "estimated_hours": 5,
+        "difficulty": "easy",
+        "monetization_potential": 3,
+        "learning_value": 2,
+        "uniqueness": 5,
+        "tags": [
+          "fun",
+          "viral",
+          "niche",
+          "content"
+        ]
+      },
+      {
+        "id": "NICHE-002",
+        "title": "Legacy COBOL Preservation Project",
+        "prompt": "Create a 'COBOL Museum' - educational resource about legacy systems.\n\nContent:\n1. History of COBOL and its impact\n2. Interactive COBOL tutorials\n3. 'Why COBOL still runs the world'\n4. Interview simulations with 'COBOL veterans'\n5. COBOL to modern language translator\n6. Gallery of famous COBOL systems\n7. Career guide for COBOL specialists\n\nAudience:\n- Young developers (education)\n- Banks looking for COBOL talent\n- History of computing enthusiasts\n\nCOBOL developers are retiring → knowledge gap → opportunity.",
+        "estimated_hours": 10,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 4,
+        "uniqueness": 5,
+        "tags": [
+          "cobol",
+          "legacy",
+          "education",
+          "niche"
+        ]
+      },
+      {
+        "id": "NICHE-003",
+        "title": "Developer Wellness Tracker",
+        "prompt": "Build a wellness app specifically for developers.\n\nTrack:\n1. Screen time and break patterns\n2. Posture reminders (RSI prevention)\n3. Eye strain (20-20-20 rule)\n4. Hydration reminders\n5. Movement suggestions\n6. Sleep quality impact on code quality\n7. Stress indicators from typing patterns\n8. Mental health check-ins\n\nDeveloper-specific:\n- Integration with IDE\n- 'You've been debugging for 2 hours, take a break'\n- Correlate breaks with bug fix rate\n- 'Your most productive after 7hr sleep'\n\nThis is health app meets developer analytics.",
+        "estimated_hours": 10,
+        "difficulty": "medium",
+        "monetization_potential": 4,
+        "learning_value": 3,
+        "uniqueness": 4,
+        "tags": [
+          "health",
+          "wellness",
+          "developers",
+          "niche"
+        ]
+      },
+      {
+        "id": "NICHE-004",
+        "title": "Programmer Parent Community Platform",
+        "prompt": "Build a community platform for programmer parents.\n\nFeatures:\n1. Forum sections:\n   - Teaching kids to code\n   - Work-life balance tips\n   - Family-friendly tech jobs\n   - STEM activities\n2. Resource library:\n   - Age-appropriate coding tools\n   - Screen time guidelines\n   - Educational games reviews\n3. Events:\n   - Virtual coding sessions with kids\n   - Parent AMAs\n   - Family hackathons\n4. Job board (family-friendly employers)\n5. Vietnamese + English sections\n\nThis builds community around my YouTube audience.",
+        "estimated_hours": 15,
+        "difficulty": "hard",
+        "monetization_potential": 4,
+        "learning_value": 3,
+        "uniqueness": 5,
+        "tags": [
+          "community",
+          "parents",
+          "family",
+          "platform",
+          "audience-building"
+        ]
+      },
+      {
+        "id": "NICHE-005",
+        "title": "Introvert Developer Networking App",
+        "prompt": "Build a networking app designed for introverted developers.\n\nFeatures:\n1. Async-first communication\n2. Code-based introductions (share a project, not small talk)\n3. 1:1 matching only (no group events)\n4. 'Energy level' indicator\n5. Scheduled interaction windows\n6. Text-only option\n7. Interest-based matching\n8. 'Quiet networking' events (parallel working sessions)\n\nAnti-features:\n- No instant messaging pressure\n- No 'seen' indicators\n- No gamification of connections\n- No public profiles required\n\nThis addresses real pain point for many developers.",
+        "estimated_hours": 12,
+        "difficulty": "hard",
+        "monetization_potential": 4,
+        "learning_value": 3,
+        "uniqueness": 5,
+        "tags": [
+          "networking",
+          "introverts",
+          "community",
+          "niche"
+        ]
+      }
+    ]
+  },
+  "QUICK_WINS": {
+    "description": "Prompts có thể hoàn thành nhanh, value cao",
+    "prompts": [
+      {
+        "id": "QUICK-001",
+        "title": "Generate My Conference Talk",
+        "prompt": "Generate a complete conference talk for me.\n\nTopic: 'How I Use Claude Code to 10x My Productivity'\n\nDeliver:\n1. Title and abstract\n2. Speaker bio variations (1 sentence, paragraph, full)\n3. Complete slide deck (30 slides, 30 min talk)\n4. Speaker notes for each slide\n5. Demo script and code\n6. Q&A preparation (10 likely questions + answers)\n7. Promotional tweet thread\n8. LinkedIn post\n\nTone: Practical, story-driven, not salesy.\nInclude specific examples from my profile.",
+        "estimated_hours": 3,
+        "difficulty": "easy",
+        "monetization_potential": 4,
+        "learning_value": 2,
+        "uniqueness": 3,
+        "tags": [
+          "speaking",
+          "content",
+          "quick-win",
+          "marketing"
+        ]
+      },
+      {
+        "id": "QUICK-002",
+        "title": "Create My Developer Portfolio",
+        "prompt": "Build a complete developer portfolio website.\n\nSections:\n1. About (narrative, not resume)\n2. Skills (visual, not list)\n3. Projects (6-8 highlights)\n4. Blog integration\n5. YouTube channel embed\n6. Contact form\n7. Japanese version toggle\n8. Dark mode\n\nStyle: Modern, clean, fast-loading.\nPersonality: Technical but approachable.\n\nInclude:\n- Responsive design\n- SEO optimization\n- Analytics integration\n- Deployment to Vercel/Netlify\n\nThis is an asset I'll use for years.",
+        "estimated_hours": 4,
+        "difficulty": "easy",
+        "monetization_potential": 3,
+        "learning_value": 2,
+        "uniqueness": 2,
+        "tags": [
+          "portfolio",
+          "personal-brand",
+          "quick-win",
+          "website"
+        ]
+      },
+      {
+        "id": "QUICK-003",
+        "title": "Generate 50 YouTube Video Ideas",
+        "prompt": "Generate 50 specific YouTube video ideas for 'Code with AI' channel.\n\nCategories:\n- Tutorial (step-by-step builds)\n- Review (tools, products)\n- Challenge (build X in Y minutes)\n- Behind the scenes (real work)\n- Family coding (with kids)\n- Opinion (hot takes)\n- Interview style (imaginary expert discussions)\n\nFor each idea:\n- Title (optimized for clicks)\n- Hook (first 10 seconds)\n- Value proposition\n- Estimated production time\n- Potential view count (low/medium/high)\n- Related video connections\n\nPrioritize unique angles, not generic topics.",
+        "estimated_hours": 2,
+        "difficulty": "easy",
+        "monetization_potential": 4,
+        "learning_value": 2,
+        "uniqueness": 4,
+        "tags": [
+          "youtube",
+          "ideas",
+          "quick-win",
+          "content-planning"
+        ]
+      },
+      {
+        "id": "QUICK-004",
+        "title": "LinkedIn Content Month",
+        "prompt": "Generate 30 days of LinkedIn posts for my professional brand.\n\nMix:\n- Day 1-7: Story posts (career lessons)\n- Day 8-14: Tactical tips (AI usage)\n- Day 15-21: Opinion/hot takes\n- Day 22-28: Community engagement\n- Day 29-30: Promotional (services, channel)\n\nFor each post:\n- Full text (ready to post)\n- Hook (first line)\n- Call to action\n- Hashtags\n- Best posting time\n- Image suggestion\n\nTone: Authentic, not LinkedIn-bro.\nTopics: AI, Java, parenting, career, Vietnamese tech scene.",
+        "estimated_hours": 2,
+        "difficulty": "easy",
+        "monetization_potential": 3,
+        "learning_value": 2,
+        "uniqueness": 3,
+        "tags": [
+          "linkedin",
+          "content",
+          "quick-win",
+          "marketing"
+        ]
+      },
+      {
+        "id": "QUICK-005",
+        "title": "Service Offering One-Pager",
+        "prompt": "Create a professional one-pager for my consulting services.\n\nServices:\n1. AI Integration Consulting\n2. Legacy Java Modernization\n3. Technical Due Diligence\n4. Japanese-Vietnamese Project Bridge\n5. Developer Training/Workshops\n\nFor each service:\n- Clear value proposition\n- Deliverables list\n- Ideal client profile\n- Price range (or 'Contact')\n- Timeline\n- Past results/testimonials (placeholder)\n\nFormats needed:\n- PDF (printable)\n- Web version\n- Email-friendly version\n- Japanese translation\n\nThis is sales collateral I need.",
+        "estimated_hours": 2,
+        "difficulty": "easy",
+        "monetization_potential": 5,
+        "learning_value": 2,
+        "uniqueness": 3,
+        "tags": [
+          "consulting",
+          "sales",
+          "quick-win",
+          "marketing"
+        ]
+      },
+      {
+        "id": "QUICK-006",
+        "title": "Email Templates Library",
+        "prompt": "Create a library of professional email templates.\n\nCategories:\n1. Client outreach (cold, warm, follow-up)\n2. Project communication (kickoff, status, delay, completion)\n3. Networking (introduction, thank you, referral request)\n4. Negotiation (rate increase, scope change, pushback)\n5. Job-related (application, follow-up, decline)\n6. Community (collaboration request, guest post, podcast invite)\n\nFor each:\n- Subject line options\n- Email body\n- Variables to customize [NAME], [PROJECT]\n- When to use\n- Don't do this (anti-patterns)\n\nInclude Vietnamese and Japanese versions for relevant ones.",
+        "estimated_hours": 2,
+        "difficulty": "easy",
+        "monetization_potential": 2,
+        "learning_value": 2,
+        "uniqueness": 2,
+        "tags": [
+          "templates",
+          "communication",
+          "quick-win",
+          "productivity"
+        ]
+      },
+      {
+        "id": "QUICK-007",
+        "title": "Technical Interview Question Bank",
+        "prompt": "Create a question bank for interviewing Java developers.\n\nLevels:\n- Junior (0-2 years)\n- Mid (2-5 years)\n- Senior (5+ years)\n- Principal/Architect\n\nCategories:\n- Core Java\n- Spring Boot\n- Database/SQL\n- System design\n- Coding challenges\n- Behavioral\n- Problem-solving\n\nFor each question:\n- The question\n- What it tests\n- Good answer indicators\n- Red flags\n- Follow-up questions\n- Time allocation\n\nThis is useful for my team hiring AND can be content.",
+        "estimated_hours": 3,
+        "difficulty": "easy",
+        "monetization_potential": 3,
+        "learning_value": 3,
+        "uniqueness": 3,
+        "tags": [
+          "interview",
+          "hiring",
+          "quick-win",
+          "content"
+        ]
+      },
+      {
+        "id": "QUICK-008",
+        "title": "Sprint Retrospective Facilitation Kit",
+        "prompt": "Create a comprehensive retrospective facilitation kit.\n\nFormats:\n1. Standard (What went well, what didn't, actions)\n2. Sailboat (wind, anchor, rocks, island)\n3. 4Ls (Liked, Learned, Lacked, Longed for)\n4. Start/Stop/Continue\n5. Mad/Sad/Glad\n6. Timeline\n7. Energy graph\n\nFor each:\n- Miro/Figma template\n- Facilitation script\n- Timer guidance\n- Anti-patterns to avoid\n- Action item template\n\nBonus:\n- Remote facilitation tips\n- Dealing with silent participants\n- Handling blame/conflict\n\nUseful for my teams AND training content.",
+        "estimated_hours": 2,
+        "difficulty": "easy",
+        "monetization_potential": 3,
+        "learning_value": 3,
+        "uniqueness": 3,
+        "tags": [
+          "agile",
+          "retrospective",
+          "quick-win",
+          "templates"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="114+ curated prompts for Claude Code mastery. Build SaaS, learn AI, create content, and more.">
+    <meta name="keywords" content="Claude, AI, prompts, Claude Code, productivity, SaaS, learning">
+    <meta name="author" content="Duong Van">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Prompt Database - 114+ Curated Prompts for Claude Code">
+    <meta property="og:description" content="High-value prompts for building SaaS, learning AI, creating content, and maximizing your Claude Code subscription.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630/1a1a2e/00d9ff?text=Prompt+Database">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Prompt Database - 114+ Curated Prompts">
+    <meta name="twitter:description" content="High-value prompts for Claude Code mastery">
+    
+    <title>🎯 Prompt Database - 114+ Curated Prompts for Claude Code</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎯</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">🎯</div>
+            <h1>Prompt Database</h1>
+            <p class="subtitle">114+ curated prompts for Claude Code mastery | By Duong Van</p>
+            
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number" id="totalCount">0</div>
+                    <div class="stat-label">Total Prompts</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" id="categoryCount">0</div>
+                    <div class="stat-label">Categories</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" id="hoursValue">0</div>
+                    <div class="stat-label">Hours of Work</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" id="filteredCount">0</div>
+                    <div class="stat-label">Showing</div>
+                </div>
+            </div>
+        </header>
+        
+        <!-- Controls -->
+        <div class="controls">
+            <input type="text" 
+                   class="search-box" 
+                   id="searchInput"
+                   placeholder="🔍 Search prompts... (title, tags, content) — Press / to focus"
+                   autocomplete="off">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="quick">⚡ Quick (&lt;4hr)</button>
+            <button class="filter-btn" data-filter="money">💰 Monetization 5★</button>
+            <button class="filter-btn" data-filter="learn">📚 Learning 5★</button>
+            <button class="filter-btn" data-filter="unique">🎲 Unique 5★</button>
+            <button class="filter-btn" data-filter="priority">🔥 Priority</button>
+        </div>
+        
+        <!-- Categories -->
+        <div class="categories" id="categories">
+            <!-- Rendered by JavaScript -->
+        </div>
+        
+        <!-- Results Info -->
+        <div class="results-info" id="resultsInfo"></div>
+        
+        <!-- Prompts Grid -->
+        <div class="prompts-grid" id="promptsGrid">
+            <div class="loading">
+                <div class="spinner"></div>
+            </div>
+        </div>
+        
+        <!-- Empty State -->
+        <div class="empty-state" id="emptyState" style="display: none;">
+            <div class="icon">🔍</div>
+            <p>No prompts found. Try different search terms or filters.</p>
+        </div>
+        
+        <!-- Footer -->
+        <footer>
+            <p>
+                Made with ❤️ by <strong>Duong Van</strong> | 
+                <a href="https://github.com/duongvan" target="_blank">GitHub</a> | 
+                <a href="#" onclick="downloadPrompts(); return false;">📥 Download All Prompts</a>
+            </p>
+            <p style="margin-top: 10px; font-size: 0.85rem;">
+                💡 Press <kbd>/</kbd> to search | <kbd>Esc</kbd> to close modal
+            </p>
+        </footer>
+    </div>
+    
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div>
+                    <div class="prompt-id" id="modalId"></div>
+                    <h2 id="modalTitle"></h2>
+                </div>
+                <span class="close-btn" onclick="closeModal()">×</span>
+            </div>
+            
+            <div class="modal-meta" id="modalMeta"></div>
+            
+            <div class="modal-tags" id="modalTags"></div>
+            
+            <div class="prompt-full" id="modalPrompt"></div>
+            
+            <div class="modal-actions">
+                <button class="btn btn-primary" onclick="copyPrompt()">
+                    📋 Copy Prompt to Clipboard
+                </button>
+                <button class="btn btn-secondary" onclick="closeModal()">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+    
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+</body>
+</html>
